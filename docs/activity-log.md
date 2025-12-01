@@ -11,6 +11,7 @@ Day-to-day notes on the BAP token work.
 - 2025-11-30 — Rearranged helper ordering in backend
 - 2025-11-30 — Refined the CLI help text
 - 2025-11-30 — Wrote examples for the burn command
+- 2025-11-30 — Reviewed transfer destination creation
 - 2025-12-01 — Notes on transaction confirmation flow
 - 2025-12-02 — Notes on transaction confirmation flow
 - 2025-12-03 — Trimmed duplicated CLI argument handling
