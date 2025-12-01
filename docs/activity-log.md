@@ -14,6 +14,7 @@ Day-to-day notes on the BAP token work.
 - 2025-11-30 — Reviewed transfer destination creation
 - 2025-11-30 — Checked devnet RPC failover behaviour
 - 2025-11-30 — Wrote a short note on commitment levels
+- 2025-11-30 — Annotation pass over backend helpers
 - 2025-12-01 — Notes on transaction confirmation flow
 - 2025-12-02 — Notes on transaction confirmation flow
 - 2025-12-03 — Trimmed duplicated CLI argument handling
