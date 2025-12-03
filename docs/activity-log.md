@@ -39,6 +39,7 @@ Day-to-day notes on the BAP token work.
 - 2025-12-03 — Sketched the token account creation flow
 - 2025-12-03 — Documented the metadata PDA seeds
 - 2025-12-03 — Annotation pass over backend helpers
+- 2025-12-03 — Inspected associated token account derivation
 - 2025-12-04 — Cross-checked decimals handling in mint_to
 - 2025-12-05 — Notes on Metaplex metadata layout
 - 2025-12-06 — Checked devnet RPC failover behaviour
