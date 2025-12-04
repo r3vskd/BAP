@@ -55,6 +55,7 @@ Day-to-day notes on the BAP token work.
 - 2025-12-04 — Reread the mint account layout offsets
 - 2025-12-04 — Compared devnet and mainnet commitment levels
 - 2025-12-04 — Wrote a short note on commitment levels
+- 2025-12-04 — Annotation pass over backend helpers
 - 2025-12-05 — Notes on Metaplex metadata layout
 - 2025-12-06 — Checked devnet RPC failover behaviour
 - 2025-12-07 — Looked at circulating supply math
