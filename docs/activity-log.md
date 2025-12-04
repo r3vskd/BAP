@@ -46,6 +46,7 @@ Day-to-day notes on the BAP token work.
 - 2025-12-03 — Noted authority signer requirements
 - 2025-12-03 — Notes on Metaplex metadata layout
 - 2025-12-03 — Traced metadata PDA derivation again
+- 2025-12-03 — Outlined the metadata update instruction
 - 2025-12-04 — Cross-checked decimals handling in mint_to
 - 2025-12-05 — Notes on Metaplex metadata layout
 - 2025-12-06 — Checked devnet RPC failover behaviour
