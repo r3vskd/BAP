@@ -7,3 +7,4 @@ Day-to-day notes on the BAP token work.
 - 2025-11-30 — Compared devnet and mainnet commitment levels
 - 2025-12-01 — Notes on transaction confirmation flow
 - 2025-12-02 — Notes on transaction confirmation flow
+- 2025-12-03 — Trimmed duplicated CLI argument handling
