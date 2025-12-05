@@ -83,6 +83,7 @@ Day-to-day notes on the BAP token work.
 - 2025-12-05 — Checked decimals rounding on transfers
 - 2025-12-05 — Traced an associated token address case
 - 2025-12-05 — Sketched the token account creation flow
+- 2025-12-05 — Checked rent exemption math for mints
 - 2025-12-06 — Checked devnet RPC failover behaviour
 - 2025-12-07 — Looked at circulating supply math
 - 2025-12-08 — Wrote up mint lifecycle edge cases
