@@ -65,6 +65,7 @@ Day-to-day notes on the BAP token work.
 - 2025-12-04 — Followed the freeze authority remove path
 - 2025-12-04 — Verified supply accounting after burn
 - 2025-12-05 — Notes on Metaplex metadata layout
+- 2025-12-05 — Notes on mainnet cluster differences
 - 2025-12-06 — Checked devnet RPC failover behaviour
 - 2025-12-07 — Looked at circulating supply math
 - 2025-12-08 — Wrote up mint lifecycle edge cases
