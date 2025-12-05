@@ -71,6 +71,7 @@ Day-to-day notes on the BAP token work.
 - 2025-12-05 — Wrote up mint lifecycle edge cases
 - 2025-12-05 — Cleaned up duplicated pubkey parsing
 - 2025-12-05 — Checked error messages for missing keypair
+- 2025-12-05 — Rearranged helper ordering in backend
 - 2025-12-06 — Checked devnet RPC failover behaviour
 - 2025-12-07 — Looked at circulating supply math
 - 2025-12-08 — Wrote up mint lifecycle edge cases
