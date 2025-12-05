@@ -62,6 +62,7 @@ Day-to-day notes on the BAP token work.
 - 2025-12-04 — Noted RPC rate limit behaviour on devnet
 - 2025-12-04 — Reviewed wallet keypair loading paths
 - 2025-12-04 — Tidied up local devnet setup steps
+- 2025-12-04 — Followed the freeze authority remove path
 - 2025-12-05 — Notes on Metaplex metadata layout
 - 2025-12-06 — Checked devnet RPC failover behaviour
 - 2025-12-07 — Looked at circulating supply math
