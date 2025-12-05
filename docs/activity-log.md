@@ -69,6 +69,7 @@ Day-to-day notes on the BAP token work.
 - 2025-12-05 — Drafted notes on compute budget instructions
 - 2025-12-05 — Thought about burn flow invariants
 - 2025-12-05 — Wrote up mint lifecycle edge cases
+- 2025-12-05 — Cleaned up duplicated pubkey parsing
 - 2025-12-06 — Checked devnet RPC failover behaviour
 - 2025-12-07 — Looked at circulating supply math
 - 2025-12-08 — Wrote up mint lifecycle edge cases
