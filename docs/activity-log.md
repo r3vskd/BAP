@@ -79,6 +79,7 @@ Day-to-day notes on the BAP token work.
 - 2025-12-05 — Outlined the metadata update instruction
 - 2025-12-05 — Cross-checked decimals handling in mint_to
 - 2025-12-05 — Wrote examples for the burn command
+- 2025-12-05 — Compared Token Program instruction sizes
 - 2025-12-06 — Checked devnet RPC failover behaviour
 - 2025-12-07 — Looked at circulating supply math
 - 2025-12-08 — Wrote up mint lifecycle edge cases
