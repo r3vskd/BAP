@@ -11,3 +11,4 @@ Day-to-day notes on the BAP token work.
 - 2025-12-04 — Cross-checked decimals handling in mint_to
 - 2025-12-05 — Notes on Metaplex metadata layout
 - 2025-12-06 — Checked devnet RPC failover behaviour
+- 2025-12-07 — Looked at circulating supply math
