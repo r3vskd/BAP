@@ -14,3 +14,4 @@ Day-to-day notes on the BAP token work.
 - 2025-12-07 — Looked at circulating supply math
 - 2025-12-08 — Wrote up mint lifecycle edge cases
 - 2025-12-09 — Cross-checked decimals handling in mint_to
+- 2025-12-10 — Cross-checked decimals handling in mint_to
