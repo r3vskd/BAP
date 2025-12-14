@@ -99,6 +99,7 @@ Day-to-day notes on the BAP token work.
 - 2025-12-13 — Skimmed solders transaction signing paths
 - 2025-12-13 — Wrote up mint lifecycle edge cases
 - 2025-12-13 — Inspected associated token account derivation
+- 2025-12-13 — Thought about burn flow invariants
 - 2025-12-14 — Reviewed wallet keypair loading paths
 - 2025-12-15 — Checked devnet RPC failover behaviour
 - 2025-12-16 — Trimmed duplicated CLI argument handling
