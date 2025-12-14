@@ -18,3 +18,4 @@ Day-to-day notes on the BAP token work.
 - 2025-12-11 — Clarified freeze authority revoke ordering
 - 2025-12-12 — Notes on Metaplex metadata layout
 - 2025-12-13 — Skimmed solders transaction signing paths
+- 2025-12-14 — Reviewed wallet keypair loading paths
