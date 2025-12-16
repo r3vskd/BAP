@@ -117,6 +117,7 @@ Day-to-day notes on the BAP token work.
 - 2025-12-16 — Checked the airdrop workflow docs
 - 2025-12-16 — Read through spl-token instruction builders
 - 2025-12-16 — Skimmed solders transaction signing paths
+- 2025-12-16 — Looked at priority fee settings
 - 2025-12-17 — Wrote up mint lifecycle edge cases
 - 2025-12-18 — Compared devnet and mainnet commitment levels
 - 2025-12-19 — Documented the metadata PDA seeds
