@@ -110,6 +110,7 @@ Day-to-day notes on the BAP token work.
 - 2025-12-16 — Cleaned up duplicated pubkey parsing
 - 2025-12-16 — Followed the freeze authority remove path
 - 2025-12-16 — Annotation pass over backend helpers
+- 2025-12-16 — Clarified freeze authority revoke ordering
 - 2025-12-17 — Wrote up mint lifecycle edge cases
 - 2025-12-18 — Compared devnet and mainnet commitment levels
 - 2025-12-19 — Documented the metadata PDA seeds
