@@ -121,6 +121,7 @@ Day-to-day notes on the BAP token work.
 - 2025-12-16 — Reviewed transfer destination creation
 - 2025-12-16 — Sketched the token account creation flow
 - 2025-12-16 — Traced metadata PDA derivation again
+- 2025-12-16 — Cross-checked decimals handling in mint_to
 - 2025-12-17 — Wrote up mint lifecycle edge cases
 - 2025-12-18 — Compared devnet and mainnet commitment levels
 - 2025-12-19 — Documented the metadata PDA seeds
