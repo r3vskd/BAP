@@ -125,6 +125,7 @@ Day-to-day notes on the BAP token work.
 - 2025-12-16 — Wrote examples for the burn command
 - 2025-12-16 — Inspected associated token account derivation
 - 2025-12-16 — Checked devnet RPC failover behaviour
+- 2025-12-16 — Looked at circulating supply math
 - 2025-12-17 — Wrote up mint lifecycle edge cases
 - 2025-12-18 — Compared devnet and mainnet commitment levels
 - 2025-12-19 — Documented the metadata PDA seeds
