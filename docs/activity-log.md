@@ -130,6 +130,7 @@ Day-to-day notes on the BAP token work.
 - 2025-12-17 — Wrote up mint lifecycle edge cases
 - 2025-12-18 — Compared devnet and mainnet commitment levels
 - 2025-12-18 — Read the solders instruction constructors
+- 2025-12-18 — Inspected associated token account derivation
 - 2025-12-19 — Documented the metadata PDA seeds
 - 2025-12-20 — Reviewed wallet keypair loading paths
 - 2025-12-21 — Checked devnet RPC failover behaviour
