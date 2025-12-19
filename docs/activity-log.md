@@ -142,6 +142,7 @@ Day-to-day notes on the BAP token work.
 - 2025-12-19 — Checked devnet RPC failover behaviour
 - 2025-12-19 — Cleaned up duplicated pubkey parsing
 - 2025-12-19 — Notes on mainnet cluster differences
+- 2025-12-19 — Read the solders instruction constructors
 - 2025-12-20 — Reviewed wallet keypair loading paths
 - 2025-12-21 — Checked devnet RPC failover behaviour
 - 2025-12-22 — Compared devnet and mainnet commitment levels
