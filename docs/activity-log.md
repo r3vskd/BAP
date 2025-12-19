@@ -139,6 +139,7 @@ Day-to-day notes on the BAP token work.
 - 2025-12-19 — Noted authority signer requirements
 - 2025-12-19 — Sketched error handling for RPC timeouts
 - 2025-12-19 — Reviewed wallet keypair loading paths
+- 2025-12-19 — Checked devnet RPC failover behaviour
 - 2025-12-20 — Reviewed wallet keypair loading paths
 - 2025-12-21 — Checked devnet RPC failover behaviour
 - 2025-12-22 — Compared devnet and mainnet commitment levels
