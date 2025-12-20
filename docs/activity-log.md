@@ -147,6 +147,7 @@ Day-to-day notes on the BAP token work.
 - 2025-12-19 — Notes on transaction confirmation flow
 - 2025-12-19 — Cross-checked decimals handling in mint_to
 - 2025-12-19 — Outlined the metadata update instruction
+- 2025-12-19 — Refined the CLI help text
 - 2025-12-20 — Reviewed wallet keypair loading paths
 - 2025-12-21 — Checked devnet RPC failover behaviour
 - 2025-12-22 — Compared devnet and mainnet commitment levels
