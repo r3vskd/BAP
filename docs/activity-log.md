@@ -151,6 +151,7 @@ Day-to-day notes on the BAP token work.
 - 2025-12-19 — Traced metadata PDA derivation again
 - 2025-12-19 — Rearranged helper ordering in backend
 - 2025-12-19 — Looked at priority fee settings
+- 2025-12-19 — Compared devnet and mainnet commitment levels
 - 2025-12-20 — Reviewed wallet keypair loading paths
 - 2025-12-21 — Checked devnet RPC failover behaviour
 - 2025-12-22 — Compared devnet and mainnet commitment levels
