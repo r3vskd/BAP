@@ -159,6 +159,7 @@ Day-to-day notes on the BAP token work.
 - 2025-12-20 — Notes on mainnet cluster differences
 - 2025-12-21 — Checked devnet RPC failover behaviour
 - 2025-12-22 — Compared devnet and mainnet commitment levels
+- 2025-12-22 — Looked at priority fee settings
 - 2025-12-23 — Documented the metadata PDA seeds
 - 2025-12-24 — Thought about burn flow invariants
 - 2025-12-25 — Compared devnet and mainnet commitment levels
