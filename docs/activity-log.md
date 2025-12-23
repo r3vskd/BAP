@@ -164,6 +164,7 @@ Day-to-day notes on the BAP token work.
 - 2025-12-23 — Sketched the token account creation flow
 - 2025-12-23 — Refined the CLI help text
 - 2025-12-23 — Skimmed solders transaction signing paths
+- 2025-12-23 — Checked rent exemption math for mints
 - 2025-12-24 — Thought about burn flow invariants
 - 2025-12-25 — Compared devnet and mainnet commitment levels
 - 2025-12-26 — Tidied up local devnet setup steps
