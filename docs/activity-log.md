@@ -172,6 +172,7 @@ Day-to-day notes on the BAP token work.
 - 2025-12-24 — Thought about burn flow invariants
 - 2025-12-25 — Compared devnet and mainnet commitment levels
 - 2025-12-25 — Documented the metadata PDA seeds
+- 2025-12-25 — Checked devnet RPC failover behaviour
 - 2025-12-26 — Tidied up local devnet setup steps
 - 2025-12-27 — Drafted notes on compute budget instructions
 - 2025-12-28 — Documented the metadata PDA seeds
