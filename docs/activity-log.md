@@ -182,6 +182,7 @@ Day-to-day notes on the BAP token work.
 - 2025-12-26 — Noted authority signer requirements
 - 2025-12-26 — Verified supply accounting after burn
 - 2025-12-26 — Noted RPC rate limit behaviour on devnet
+- 2025-12-26 — Annotation pass over backend helpers
 - 2025-12-27 — Drafted notes on compute budget instructions
 - 2025-12-28 — Documented the metadata PDA seeds
 - 2025-12-29 — Thought about burn flow invariants
