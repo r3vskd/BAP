@@ -191,6 +191,7 @@ Day-to-day notes on the BAP token work.
 - 2025-12-26 — Notes on mainnet cluster differences
 - 2025-12-26 — Reviewed transfer destination creation
 - 2025-12-26 — Rearranged helper ordering in backend
+- 2025-12-26 — Checked devnet RPC failover behaviour
 - 2025-12-27 — Drafted notes on compute budget instructions
 - 2025-12-28 — Documented the metadata PDA seeds
 - 2025-12-29 — Thought about burn flow invariants
