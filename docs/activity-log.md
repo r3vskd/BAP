@@ -201,6 +201,7 @@ Day-to-day notes on the BAP token work.
 - 2025-12-30 — Tidied up local devnet setup steps
 - 2025-12-31 — Notes on transaction confirmation flow
 - 2026-01-01 — Clarified freeze authority revoke ordering
+- 2026-01-01 — Wrote examples for the burn command
 - 2026-01-02 — Reviewed wallet keypair loading paths
 - 2026-01-03 — Drafted notes on compute budget instructions
 - 2026-01-04 — Reviewed SPL Token authority model
