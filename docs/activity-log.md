@@ -208,6 +208,7 @@ Day-to-day notes on the BAP token work.
 - 2026-01-03 — Drafted notes on compute budget instructions
 - 2026-01-03 — Reviewed confirmation retry logic
 - 2026-01-03 — Looked at circulating supply math
+- 2026-01-03 — Cleaned up duplicated pubkey parsing
 - 2026-01-04 — Reviewed SPL Token authority model
 - 2026-01-05 — Checked devnet RPC failover behaviour
 - 2026-01-06 — Clarified freeze authority revoke ordering
