@@ -212,6 +212,7 @@ Day-to-day notes on the BAP token work.
 - 2026-01-03 — Clarified freeze authority revoke ordering
 - 2026-01-03 — Wrote examples for the burn command
 - 2026-01-03 — Checked devnet RPC failover behaviour
+- 2026-01-03 — Read through spl-token instruction builders
 - 2026-01-04 — Reviewed SPL Token authority model
 - 2026-01-05 — Checked devnet RPC failover behaviour
 - 2026-01-06 — Clarified freeze authority revoke ordering
