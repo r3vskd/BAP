@@ -215,6 +215,7 @@ Day-to-day notes on the BAP token work.
 - 2026-01-03 — Read through spl-token instruction builders
 - 2026-01-03 — Traced metadata PDA derivation again
 - 2026-01-03 — Refined the CLI help text
+- 2026-01-03 — Tidied up local devnet setup steps
 - 2026-01-04 — Reviewed SPL Token authority model
 - 2026-01-05 — Checked devnet RPC failover behaviour
 - 2026-01-06 — Clarified freeze authority revoke ordering
