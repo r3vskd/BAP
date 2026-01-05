@@ -40,3 +40,4 @@ Day-to-day notes on the BAP token work.
 - 2026-01-02 — Reviewed wallet keypair loading paths
 - 2026-01-03 — Drafted notes on compute budget instructions
 - 2026-01-04 — Reviewed SPL Token authority model
+- 2026-01-05 — Checked devnet RPC failover behaviour
