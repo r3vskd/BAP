@@ -230,6 +230,7 @@ Day-to-day notes on the BAP token work.
 - 2026-01-05 — Notes on mainnet cluster differences
 - 2026-01-05 — Wrote a short note on commitment levels
 - 2026-01-06 — Clarified freeze authority revoke ordering
+- 2026-01-06 — Notes on Metaplex metadata layout
 - 2026-01-07 — Read through spl-token instruction builders
 - 2026-01-08 — Notes on transaction confirmation flow
 - 2026-01-09 — Documented the metadata PDA seeds
