@@ -247,6 +247,7 @@ Day-to-day notes on the BAP token work.
 - 2026-01-08 — Trimmed duplicated CLI argument handling
 - 2026-01-08 — Rearranged helper ordering in backend
 - 2026-01-08 — Traced metadata PDA derivation again
+- 2026-01-08 — Wrote up mint lifecycle edge cases
 - 2026-01-09 — Documented the metadata PDA seeds
 - 2026-01-10 — Documented the metadata PDA seeds
 - 2026-01-11 — Checked devnet RPC failover behaviour
