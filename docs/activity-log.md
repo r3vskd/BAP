@@ -243,6 +243,7 @@ Day-to-day notes on the BAP token work.
 - 2026-01-08 — Documented the metadata PDA seeds
 - 2026-01-08 — Wrote examples for the burn command
 - 2026-01-08 — Wrote a short note on commitment levels
+- 2026-01-08 — Reviewed confirmation retry logic
 - 2026-01-09 — Documented the metadata PDA seeds
 - 2026-01-10 — Documented the metadata PDA seeds
 - 2026-01-11 — Checked devnet RPC failover behaviour
