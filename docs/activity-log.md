@@ -237,6 +237,7 @@ Day-to-day notes on the BAP token work.
 - 2026-01-07 — Read through spl-token instruction builders
 - 2026-01-08 — Notes on transaction confirmation flow
 - 2026-01-08 — Outlined the metadata update instruction
+- 2026-01-08 — Traced an associated token address case
 - 2026-01-09 — Documented the metadata PDA seeds
 - 2026-01-10 — Documented the metadata PDA seeds
 - 2026-01-11 — Checked devnet RPC failover behaviour
