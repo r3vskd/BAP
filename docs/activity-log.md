@@ -250,6 +250,7 @@ Day-to-day notes on the BAP token work.
 - 2026-01-08 — Wrote up mint lifecycle edge cases
 - 2026-01-08 — Skimmed solders transaction signing paths
 - 2026-01-08 — Noted authority signer requirements
+- 2026-01-08 — Looked at circulating supply math
 - 2026-01-09 — Documented the metadata PDA seeds
 - 2026-01-10 — Documented the metadata PDA seeds
 - 2026-01-11 — Checked devnet RPC failover behaviour
