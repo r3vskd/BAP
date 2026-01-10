@@ -258,6 +258,7 @@ Day-to-day notes on the BAP token work.
 - 2026-01-10 — Documented the metadata PDA seeds
 - 2026-01-10 — Traced an associated token address case
 - 2026-01-10 — Reviewed transfer destination creation
+- 2026-01-10 — Reviewed wallet keypair loading paths
 - 2026-01-11 — Checked devnet RPC failover behaviour
 - 2026-01-12 — Drafted notes on compute budget instructions
 - 2026-01-13 — Read through spl-token instruction builders
