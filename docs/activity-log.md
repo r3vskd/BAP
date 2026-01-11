@@ -46,3 +46,4 @@ Day-to-day notes on the BAP token work.
 - 2026-01-08 — Notes on transaction confirmation flow
 - 2026-01-09 — Documented the metadata PDA seeds
 - 2026-01-10 — Documented the metadata PDA seeds
+- 2026-01-11 — Checked devnet RPC failover behaviour
