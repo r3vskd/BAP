@@ -268,6 +268,7 @@ Day-to-day notes on the BAP token work.
 - 2026-01-13 — Sketched the token account creation flow
 - 2026-01-13 — Outlined the metadata update instruction
 - 2026-01-14 — Tidied up local devnet setup steps
+- 2026-01-14 — Reviewed transfer destination creation
 - 2026-01-15 — Looked at circulating supply math
 - 2026-01-16 — Tidied up local devnet setup steps
 - 2026-01-17 — Documented the metadata PDA seeds
