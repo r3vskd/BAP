@@ -277,6 +277,7 @@ Day-to-day notes on the BAP token work.
 - 2026-01-14 — Checked the airdrop workflow docs
 - 2026-01-14 — Cleaned up duplicated pubkey parsing
 - 2026-01-14 — Notes on Metaplex metadata layout
+- 2026-01-14 — Inspected associated token account derivation
 - 2026-01-15 — Looked at circulating supply math
 - 2026-01-16 — Tidied up local devnet setup steps
 - 2026-01-17 — Documented the metadata PDA seeds
