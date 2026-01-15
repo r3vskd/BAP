@@ -283,6 +283,7 @@ Day-to-day notes on the BAP token work.
 - 2026-01-15 — Wrote examples for the burn command
 - 2026-01-15 — Read the solders instruction constructors
 - 2026-01-15 — Compared devnet and mainnet commitment levels
+- 2026-01-15 — Rearranged helper ordering in backend
 - 2026-01-16 — Tidied up local devnet setup steps
 - 2026-01-17 — Documented the metadata PDA seeds
 - 2026-01-18 — Notes on Metaplex metadata layout
