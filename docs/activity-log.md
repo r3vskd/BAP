@@ -285,6 +285,7 @@ Day-to-day notes on the BAP token work.
 - 2026-01-15 — Compared devnet and mainnet commitment levels
 - 2026-01-15 — Rearranged helper ordering in backend
 - 2026-01-15 — Refined the CLI help text
+- 2026-01-15 — Cross-checked decimals handling in mint_to
 - 2026-01-16 — Tidied up local devnet setup steps
 - 2026-01-17 — Documented the metadata PDA seeds
 - 2026-01-18 — Notes on Metaplex metadata layout
