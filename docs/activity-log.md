@@ -291,6 +291,7 @@ Day-to-day notes on the BAP token work.
 - 2026-01-15 — Inspected associated token account derivation
 - 2026-01-15 — Notes on transaction confirmation flow
 - 2026-01-16 — Tidied up local devnet setup steps
+- 2026-01-16 — Refined the CLI help text
 - 2026-01-17 — Documented the metadata PDA seeds
 - 2026-01-18 — Notes on Metaplex metadata layout
 - 2026-01-19 — Trimmed duplicated CLI argument handling
