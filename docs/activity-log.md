@@ -293,6 +293,7 @@ Day-to-day notes on the BAP token work.
 - 2026-01-16 — Tidied up local devnet setup steps
 - 2026-01-16 — Refined the CLI help text
 - 2026-01-17 — Documented the metadata PDA seeds
+- 2026-01-17 — Checked rent exemption math for mints
 - 2026-01-18 — Notes on Metaplex metadata layout
 - 2026-01-19 — Trimmed duplicated CLI argument handling
 - 2026-01-20 — Cross-checked decimals handling in mint_to
