@@ -298,6 +298,7 @@ Day-to-day notes on the BAP token work.
 - 2026-01-17 — Skimmed solders transaction signing paths
 - 2026-01-17 — Wrote examples for the burn command
 - 2026-01-17 — Checked error messages for missing keypair
+- 2026-01-17 — Notes on transaction confirmation flow
 - 2026-01-18 — Notes on Metaplex metadata layout
 - 2026-01-19 — Trimmed duplicated CLI argument handling
 - 2026-01-20 — Cross-checked decimals handling in mint_to
