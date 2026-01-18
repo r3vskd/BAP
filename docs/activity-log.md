@@ -301,6 +301,7 @@ Day-to-day notes on the BAP token work.
 - 2026-01-17 — Notes on transaction confirmation flow
 - 2026-01-17 — Notes on Metaplex metadata layout
 - 2026-01-17 — Verified supply accounting after burn
+- 2026-01-17 — Reread the mint account layout offsets
 - 2026-01-18 — Notes on Metaplex metadata layout
 - 2026-01-19 — Trimmed duplicated CLI argument handling
 - 2026-01-20 — Cross-checked decimals handling in mint_to
