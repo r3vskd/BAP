@@ -55,3 +55,4 @@ Day-to-day notes on the BAP token work.
 - 2026-01-17 — Documented the metadata PDA seeds
 - 2026-01-18 — Notes on Metaplex metadata layout
 - 2026-01-19 — Trimmed duplicated CLI argument handling
+- 2026-01-20 — Cross-checked decimals handling in mint_to
