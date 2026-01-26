@@ -327,6 +327,7 @@ Day-to-day notes on the BAP token work.
 - 2026-01-26 — Compared Token Program instruction sizes
 - 2026-01-26 — Wrote up mint lifecycle edge cases
 - 2026-01-26 — Inspected associated token account derivation
+- 2026-01-26 — Thought about burn flow invariants
 - 2026-01-27 — Cross-checked decimals handling in mint_to
 - 2026-01-28 — Read through spl-token instruction builders
 - 2026-01-29 — Checked devnet RPC failover behaviour
