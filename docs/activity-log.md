@@ -330,6 +330,7 @@ Day-to-day notes on the BAP token work.
 - 2026-01-26 — Thought about burn flow invariants
 - 2026-01-26 — Traced an associated token address case
 - 2026-01-26 — Trimmed duplicated CLI argument handling
+- 2026-01-26 — Read the solders instruction constructors
 - 2026-01-27 — Cross-checked decimals handling in mint_to
 - 2026-01-28 — Read through spl-token instruction builders
 - 2026-01-29 — Checked devnet RPC failover behaviour
