@@ -340,6 +340,7 @@ Day-to-day notes on the BAP token work.
 - 2026-01-26 — Wrote examples for the burn command
 - 2026-01-26 — Checked the airdrop workflow docs
 - 2026-01-26 — Wrote a short note on commitment levels
+- 2026-01-26 — Reviewed transfer destination creation
 - 2026-01-27 — Cross-checked decimals handling in mint_to
 - 2026-01-28 — Read through spl-token instruction builders
 - 2026-01-29 — Checked devnet RPC failover behaviour
