@@ -336,6 +336,7 @@ Day-to-day notes on the BAP token work.
 - 2026-01-26 — Reviewed wallet keypair loading paths
 - 2026-01-26 — Followed the freeze authority remove path
 - 2026-01-26 — Outlined the metadata update instruction
+- 2026-01-26 — Checked devnet RPC failover behaviour
 - 2026-01-27 — Cross-checked decimals handling in mint_to
 - 2026-01-28 — Read through spl-token instruction builders
 - 2026-01-29 — Checked devnet RPC failover behaviour
