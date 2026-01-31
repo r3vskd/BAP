@@ -361,6 +361,7 @@ Day-to-day notes on the BAP token work.
 - 2026-01-31 — Cross-checked decimals handling in mint_to
 - 2026-01-31 — Refined the CLI help text
 - 2026-01-31 — Wrote up mint lifecycle edge cases
+- 2026-01-31 — Traced an associated token address case
 - 2026-02-01 — Inspected associated token account derivation
 - 2026-02-02 — Clarified freeze authority revoke ordering
 - 2026-02-03 — Compared devnet and mainnet commitment levels
