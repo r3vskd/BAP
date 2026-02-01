@@ -379,6 +379,7 @@ Day-to-day notes on the BAP token work.
 - 2026-02-01 — Checked rent exemption math for mints
 - 2026-02-01 — Traced an associated token address case
 - 2026-02-01 — Compared Token Program instruction sizes
+- 2026-02-01 — Notes on transaction confirmation flow
 - 2026-02-02 — Clarified freeze authority revoke ordering
 - 2026-02-03 — Compared devnet and mainnet commitment levels
 - 2026-02-04 — Reviewed SPL Token authority model
