@@ -366,6 +366,7 @@ Day-to-day notes on the BAP token work.
 - 2026-01-31 — Annotation pass over backend helpers
 - 2026-01-31 — Outlined the metadata update instruction
 - 2026-01-31 — Looked at circulating supply math
+- 2026-01-31 — Read through spl-token instruction builders
 - 2026-02-01 — Inspected associated token account derivation
 - 2026-02-02 — Clarified freeze authority revoke ordering
 - 2026-02-03 — Compared devnet and mainnet commitment levels
