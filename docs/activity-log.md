@@ -67,3 +67,4 @@ Day-to-day notes on the BAP token work.
 - 2026-01-29 — Checked devnet RPC failover behaviour
 - 2026-01-30 — Trimmed duplicated CLI argument handling
 - 2026-01-31 — Tidied up local devnet setup steps
+- 2026-02-01 — Inspected associated token account derivation
