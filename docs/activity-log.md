@@ -393,6 +393,7 @@ Day-to-day notes on the BAP token work.
 - 2026-02-03 — Compared devnet and mainnet commitment levels
 - 2026-02-03 — Refined the CLI help text
 - 2026-02-03 — Looked at priority fee settings
+- 2026-02-03 — Read the solders instruction constructors
 - 2026-02-04 — Reviewed SPL Token authority model
 - 2026-02-05 — Trimmed duplicated CLI argument handling
 - 2026-02-06 — Documented the metadata PDA seeds
