@@ -409,6 +409,7 @@ Day-to-day notes on the BAP token work.
 - 2026-02-08 — Skimmed solders transaction signing paths
 - 2026-02-08 — Cleaned up duplicated pubkey parsing
 - 2026-02-08 — Notes on Metaplex metadata layout
+- 2026-02-08 — Refined the CLI help text
 - 2026-02-09 — Read through spl-token instruction builders
 - 2026-02-10 — Notes on transaction confirmation flow
 - 2026-02-11 — Tidied up local devnet setup steps
