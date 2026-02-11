@@ -76,3 +76,4 @@ Day-to-day notes on the BAP token work.
 - 2026-02-07 — Skimmed solders transaction signing paths
 - 2026-02-08 — Skimmed solders transaction signing paths
 - 2026-02-09 — Read through spl-token instruction builders
+- 2026-02-10 — Notes on transaction confirmation flow
