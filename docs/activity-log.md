@@ -80,3 +80,4 @@ Day-to-day notes on the BAP token work.
 - 2026-02-11 — Tidied up local devnet setup steps
 - 2026-02-12 — Wrote up mint lifecycle edge cases
 - 2026-02-13 — Trimmed duplicated CLI argument handling
+- 2026-02-14 — Read through spl-token instruction builders
