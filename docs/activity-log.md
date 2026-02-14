@@ -428,6 +428,7 @@ Day-to-day notes on the BAP token work.
 - 2026-02-14 — Notes on transaction confirmation flow
 - 2026-02-14 — Thought about burn flow invariants
 - 2026-02-14 — Documented the metadata PDA seeds
+- 2026-02-14 — Verified supply accounting after burn
 - 2026-02-15 — Notes on Metaplex metadata layout
 - 2026-02-16 — Wrote up mint lifecycle edge cases
 - 2026-02-17 — Annotation pass over backend helpers
