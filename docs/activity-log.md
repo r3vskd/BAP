@@ -423,6 +423,7 @@ Day-to-day notes on the BAP token work.
 - 2026-02-13 — Skimmed solders transaction signing paths
 - 2026-02-13 — Reviewed SPL Token authority model
 - 2026-02-13 — Noted authority signer requirements
+- 2026-02-13 — Drafted notes on compute budget instructions
 - 2026-02-14 — Read through spl-token instruction builders
 - 2026-02-15 — Notes on Metaplex metadata layout
 - 2026-02-16 — Wrote up mint lifecycle edge cases
