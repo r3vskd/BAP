@@ -433,6 +433,7 @@ Day-to-day notes on the BAP token work.
 - 2026-02-16 — Wrote up mint lifecycle edge cases
 - 2026-02-16 — Clarified freeze authority revoke ordering
 - 2026-02-16 — Outlined the metadata update instruction
+- 2026-02-16 — Checked rent exemption math for mints
 - 2026-02-17 — Annotation pass over backend helpers
 - 2026-02-18 — Notes on transaction confirmation flow
 - 2026-02-19 — Notes on transaction confirmation flow
