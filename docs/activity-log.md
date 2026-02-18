@@ -452,6 +452,7 @@ Day-to-day notes on the BAP token work.
 - 2026-02-17 — Traced an associated token address case
 - 2026-02-17 — Drafted notes on compute budget instructions
 - 2026-02-17 — Looked at circulating supply math
+- 2026-02-17 — Cross-checked decimals handling in mint_to
 - 2026-02-18 — Notes on transaction confirmation flow
 - 2026-02-19 — Notes on transaction confirmation flow
 - 2026-02-20 — Reviewed wallet keypair loading paths
