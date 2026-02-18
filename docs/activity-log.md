@@ -458,6 +458,7 @@ Day-to-day notes on the BAP token work.
 - 2026-02-17 — Read through spl-token instruction builders
 - 2026-02-17 — Reviewed confirmation retry logic
 - 2026-02-17 — Wrote up mint lifecycle edge cases
+- 2026-02-17 — Skimmed solders transaction signing paths
 - 2026-02-18 — Notes on transaction confirmation flow
 - 2026-02-19 — Notes on transaction confirmation flow
 - 2026-02-20 — Reviewed wallet keypair loading paths
