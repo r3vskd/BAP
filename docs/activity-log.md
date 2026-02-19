@@ -84,3 +84,4 @@ Day-to-day notes on the BAP token work.
 - 2026-02-15 — Notes on Metaplex metadata layout
 - 2026-02-16 — Wrote up mint lifecycle edge cases
 - 2026-02-17 — Annotation pass over backend helpers
+- 2026-02-18 — Notes on transaction confirmation flow
