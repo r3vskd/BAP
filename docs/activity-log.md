@@ -463,6 +463,7 @@ Day-to-day notes on the BAP token work.
 - 2026-02-18 — Notes on transaction confirmation flow
 - 2026-02-19 — Notes on transaction confirmation flow
 - 2026-02-20 — Reviewed wallet keypair loading paths
+- 2026-02-20 — Wrote a short note on commitment levels
 - 2026-02-21 — Compared devnet and mainnet commitment levels
 - 2026-02-22 — Skimmed solders transaction signing paths
 - 2026-02-23 — Checked devnet RPC failover behaviour
