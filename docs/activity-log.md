@@ -475,6 +475,7 @@ Day-to-day notes on the BAP token work.
 - 2026-02-22 — Checked the airdrop workflow docs
 - 2026-02-22 — Noted RPC rate limit behaviour on devnet
 - 2026-02-23 — Checked devnet RPC failover behaviour
+- 2026-02-23 — Read through spl-token instruction builders
 - 2026-02-24 — Inspected associated token account derivation
 - 2026-02-25 — Sketched error handling for RPC timeouts
 - 2026-02-26 — Skimmed solders transaction signing paths
