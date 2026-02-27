@@ -93,3 +93,4 @@ Day-to-day notes on the BAP token work.
 - 2026-02-24 — Inspected associated token account derivation
 - 2026-02-25 — Sketched error handling for RPC timeouts
 - 2026-02-26 — Skimmed solders transaction signing paths
+- 2026-02-27 — Compared devnet and mainnet commitment levels
