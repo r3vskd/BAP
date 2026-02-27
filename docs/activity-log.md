@@ -489,6 +489,7 @@ Day-to-day notes on the BAP token work.
 - 2026-02-25 — Wrote examples for the burn command
 - 2026-02-26 — Skimmed solders transaction signing paths
 - 2026-02-27 — Compared devnet and mainnet commitment levels
+- 2026-02-27 — Noted RPC rate limit behaviour on devnet
 - 2026-02-28 — Read through spl-token instruction builders
 - 2026-03-01 — Reviewed SPL Token authority model
 - 2026-03-02 — Clarified freeze authority revoke ordering
