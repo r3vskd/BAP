@@ -492,6 +492,7 @@ Day-to-day notes on the BAP token work.
 - 2026-02-27 — Noted RPC rate limit behaviour on devnet
 - 2026-02-27 — Checked the airdrop workflow docs
 - 2026-02-28 — Read through spl-token instruction builders
+- 2026-02-28 — Compared Token Program instruction sizes
 - 2026-03-01 — Reviewed SPL Token authority model
 - 2026-03-02 — Clarified freeze authority revoke ordering
 - 2026-03-03 — Inspected associated token account derivation
