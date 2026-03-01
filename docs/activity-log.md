@@ -495,6 +495,7 @@ Day-to-day notes on the BAP token work.
 - 2026-02-28 — Compared Token Program instruction sizes
 - 2026-02-28 — Reread the mint account layout offsets
 - 2026-02-28 — Tidied up local devnet setup steps
+- 2026-02-28 — Notes on mainnet cluster differences
 - 2026-03-01 — Reviewed SPL Token authority model
 - 2026-03-02 — Clarified freeze authority revoke ordering
 - 2026-03-03 — Inspected associated token account derivation
