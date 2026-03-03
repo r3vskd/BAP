@@ -96,3 +96,4 @@ Day-to-day notes on the BAP token work.
 - 2026-02-27 — Compared devnet and mainnet commitment levels
 - 2026-02-28 — Read through spl-token instruction builders
 - 2026-03-01 — Reviewed SPL Token authority model
+- 2026-03-02 — Clarified freeze authority revoke ordering
