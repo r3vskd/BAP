@@ -99,3 +99,4 @@ Day-to-day notes on the BAP token work.
 - 2026-03-02 — Clarified freeze authority revoke ordering
 - 2026-03-03 — Inspected associated token account derivation
 - 2026-03-04 — Clarified freeze authority revoke ordering
+- 2026-03-05 — Skimmed solders transaction signing paths
