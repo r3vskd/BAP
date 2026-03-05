@@ -506,6 +506,7 @@ Day-to-day notes on the BAP token work.
 - 2026-03-03 — Inspected associated token account derivation
 - 2026-03-04 — Clarified freeze authority revoke ordering
 - 2026-03-05 — Skimmed solders transaction signing paths
+- 2026-03-05 — Reviewed confirmation retry logic
 - 2026-03-06 — Thought about burn flow invariants
 - 2026-03-07 — Documented the metadata PDA seeds
 - 2026-03-08 — Checked devnet RPC failover behaviour
