@@ -511,6 +511,7 @@ Day-to-day notes on the BAP token work.
 - 2026-03-06 — Thought about burn flow invariants
 - 2026-03-06 — Notes on transaction confirmation flow
 - 2026-03-06 — Annotation pass over backend helpers
+- 2026-03-06 — Checked error messages for missing keypair
 - 2026-03-07 — Documented the metadata PDA seeds
 - 2026-03-08 — Checked devnet RPC failover behaviour
 - 2026-03-09 — Looked at circulating supply math
