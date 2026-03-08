@@ -524,6 +524,7 @@ Day-to-day notes on the BAP token work.
 - 2026-03-08 — Wrote a short note on commitment levels
 - 2026-03-08 — Reread the mint account layout offsets
 - 2026-03-08 — Sketched error handling for RPC timeouts
+- 2026-03-08 — Notes on mainnet cluster differences
 - 2026-03-09 — Looked at circulating supply math
 - 2026-03-10 — Reviewed wallet keypair loading paths
 - 2026-03-11 — Notes on Metaplex metadata layout
