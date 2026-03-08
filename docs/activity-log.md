@@ -527,6 +527,7 @@ Day-to-day notes on the BAP token work.
 - 2026-03-08 — Notes on mainnet cluster differences
 - 2026-03-08 — Wrote up mint lifecycle edge cases
 - 2026-03-08 — Cleaned up duplicated pubkey parsing
+- 2026-03-08 — Checked the airdrop workflow docs
 - 2026-03-09 — Looked at circulating supply math
 - 2026-03-10 — Reviewed wallet keypair loading paths
 - 2026-03-11 — Notes on Metaplex metadata layout
