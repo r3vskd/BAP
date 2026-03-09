@@ -538,6 +538,7 @@ Day-to-day notes on the BAP token work.
 - 2026-03-08 — Checked decimals rounding on transfers
 - 2026-03-08 — Checked error messages for missing keypair
 - 2026-03-09 — Looked at circulating supply math
+- 2026-03-09 — Tidied up local devnet setup steps
 - 2026-03-10 — Reviewed wallet keypair loading paths
 - 2026-03-11 — Notes on Metaplex metadata layout
 - 2026-03-12 — Clarified freeze authority revoke ordering
