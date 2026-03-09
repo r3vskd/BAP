@@ -546,6 +546,7 @@ Day-to-day notes on the BAP token work.
 - 2026-03-09 — Inspected associated token account derivation
 - 2026-03-09 — Checked rent exemption math for mints
 - 2026-03-09 — Checked error messages for missing keypair
+- 2026-03-09 — Reread the mint account layout offsets
 - 2026-03-10 — Reviewed wallet keypair loading paths
 - 2026-03-11 — Notes on Metaplex metadata layout
 - 2026-03-12 — Clarified freeze authority revoke ordering
