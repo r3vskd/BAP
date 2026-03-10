@@ -555,6 +555,7 @@ Day-to-day notes on the BAP token work.
 - 2026-03-09 — Annotation pass over backend helpers
 - 2026-03-09 — Looked at priority fee settings
 - 2026-03-09 — Checked devnet RPC failover behaviour
+- 2026-03-09 — Outlined the metadata update instruction
 - 2026-03-10 — Reviewed wallet keypair loading paths
 - 2026-03-11 — Notes on Metaplex metadata layout
 - 2026-03-12 — Clarified freeze authority revoke ordering
