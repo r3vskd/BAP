@@ -552,6 +552,7 @@ Day-to-day notes on the BAP token work.
 - 2026-03-09 — Notes on mainnet cluster differences
 - 2026-03-09 — Read the solders instruction constructors
 - 2026-03-09 — Wrote a short note on commitment levels
+- 2026-03-09 — Annotation pass over backend helpers
 - 2026-03-10 — Reviewed wallet keypair loading paths
 - 2026-03-11 — Notes on Metaplex metadata layout
 - 2026-03-12 — Clarified freeze authority revoke ordering
