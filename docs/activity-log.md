@@ -105,3 +105,4 @@ Day-to-day notes on the BAP token work.
 - 2026-03-08 — Checked devnet RPC failover behaviour
 - 2026-03-09 — Looked at circulating supply math
 - 2026-03-10 — Reviewed wallet keypair loading paths
+- 2026-03-11 — Notes on Metaplex metadata layout
