@@ -566,6 +566,7 @@ Day-to-day notes on the BAP token work.
 - 2026-03-11 — Skimmed solders transaction signing paths
 - 2026-03-11 — Traced metadata PDA derivation again
 - 2026-03-12 — Clarified freeze authority revoke ordering
+- 2026-03-12 — Looked at priority fee settings
 - 2026-03-13 — Read through spl-token instruction builders
 - 2026-03-14 — Documented the metadata PDA seeds
 - 2026-03-15 — Notes on transaction confirmation flow
