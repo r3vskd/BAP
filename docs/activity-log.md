@@ -109,3 +109,4 @@ Day-to-day notes on the BAP token work.
 - 2026-03-12 — Clarified freeze authority revoke ordering
 - 2026-03-13 — Read through spl-token instruction builders
 - 2026-03-14 — Documented the metadata PDA seeds
+- 2026-03-15 — Notes on transaction confirmation flow
