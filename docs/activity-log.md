@@ -587,6 +587,7 @@ Day-to-day notes on the BAP token work.
 - 2026-03-18 — Reread the mint account layout offsets
 - 2026-03-18 — Checked the airdrop workflow docs
 - 2026-03-18 — Refined the CLI help text
+- 2026-03-18 — Noted authority signer requirements
 - 2026-03-19 — Cross-checked decimals handling in mint_to
 - 2026-03-20 — Looked at circulating supply math
 - 2026-03-21 — Notes on transaction confirmation flow
