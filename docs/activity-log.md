@@ -112,3 +112,4 @@ Day-to-day notes on the BAP token work.
 - 2026-03-15 — Notes on transaction confirmation flow
 - 2026-03-16 — Read through spl-token instruction builders
 - 2026-03-17 — Tidied up local devnet setup steps
+- 2026-03-18 — Tidied up local devnet setup steps
