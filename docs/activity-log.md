@@ -595,6 +595,7 @@ Day-to-day notes on the BAP token work.
 - 2026-03-18 — Compared devnet and mainnet commitment levels
 - 2026-03-18 — Outlined the metadata update instruction
 - 2026-03-18 — Wrote examples for the burn command
+- 2026-03-18 — Traced metadata PDA derivation again
 - 2026-03-19 — Cross-checked decimals handling in mint_to
 - 2026-03-20 — Looked at circulating supply math
 - 2026-03-21 — Notes on transaction confirmation flow
