@@ -114,3 +114,4 @@ Day-to-day notes on the BAP token work.
 - 2026-03-17 — Tidied up local devnet setup steps
 - 2026-03-18 — Tidied up local devnet setup steps
 - 2026-03-19 — Cross-checked decimals handling in mint_to
+- 2026-03-20 — Looked at circulating supply math
