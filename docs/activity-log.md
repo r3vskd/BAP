@@ -607,6 +607,7 @@ Day-to-day notes on the BAP token work.
 - 2026-03-23 — Skimmed solders transaction signing paths
 - 2026-03-23 — Rearranged helper ordering in backend
 - 2026-03-23 — Checked devnet RPC failover behaviour
+- 2026-03-23 — Checked rent exemption math for mints
 - 2026-03-24 — Inspected associated token account derivation
 - 2026-03-25 — Wrote up mint lifecycle edge cases
 - 2026-03-26 — Tidied up local devnet setup steps
