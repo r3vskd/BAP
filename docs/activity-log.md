@@ -615,6 +615,7 @@ Day-to-day notes on the BAP token work.
 - 2026-03-23 — Noted RPC rate limit behaviour on devnet
 - 2026-03-23 — Wrote up mint lifecycle edge cases
 - 2026-03-23 — Verified supply accounting after burn
+- 2026-03-23 — Checked error messages for missing keypair
 - 2026-03-24 — Inspected associated token account derivation
 - 2026-03-25 — Wrote up mint lifecycle edge cases
 - 2026-03-26 — Tidied up local devnet setup steps
