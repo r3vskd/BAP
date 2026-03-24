@@ -118,3 +118,4 @@ Day-to-day notes on the BAP token work.
 - 2026-03-21 — Notes on transaction confirmation flow
 - 2026-03-22 — Reviewed SPL Token authority model
 - 2026-03-23 — Skimmed solders transaction signing paths
+- 2026-03-24 — Inspected associated token account derivation
