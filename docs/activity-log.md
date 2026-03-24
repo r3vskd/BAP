@@ -618,6 +618,7 @@ Day-to-day notes on the BAP token work.
 - 2026-03-23 — Checked error messages for missing keypair
 - 2026-03-24 — Inspected associated token account derivation
 - 2026-03-24 — Tidied up local devnet setup steps
+- 2026-03-24 — Reviewed SPL Token authority model
 - 2026-03-25 — Wrote up mint lifecycle edge cases
 - 2026-03-26 — Tidied up local devnet setup steps
 - 2026-03-27 — Clarified freeze authority revoke ordering
