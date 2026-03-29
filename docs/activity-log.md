@@ -635,6 +635,7 @@ Day-to-day notes on the BAP token work.
 - 2026-03-27 — Clarified freeze authority revoke ordering
 - 2026-03-28 — Notes on transaction confirmation flow
 - 2026-03-29 — Read through spl-token instruction builders
+- 2026-03-29 — Wrote a short note on commitment levels
 - 2026-03-30 — Looked at circulating supply math
 - 2026-03-31 — Checked devnet RPC failover behaviour
 - 2026-04-01 — Sketched error handling for RPC timeouts
