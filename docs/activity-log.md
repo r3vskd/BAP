@@ -643,6 +643,7 @@ Day-to-day notes on the BAP token work.
 - 2026-03-29 — Verified supply accounting after burn
 - 2026-03-30 — Looked at circulating supply math
 - 2026-03-30 — Reread the mint account layout offsets
+- 2026-03-30 — Checked the airdrop workflow docs
 - 2026-03-31 — Checked devnet RPC failover behaviour
 - 2026-04-01 — Sketched error handling for RPC timeouts
 - 2026-04-02 — Read through spl-token instruction builders
