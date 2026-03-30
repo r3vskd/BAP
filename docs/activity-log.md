@@ -646,6 +646,7 @@ Day-to-day notes on the BAP token work.
 - 2026-03-30 — Checked the airdrop workflow docs
 - 2026-03-30 — Sketched the token account creation flow
 - 2026-03-30 — Refined the CLI help text
+- 2026-03-30 — Cross-checked decimals handling in mint_to
 - 2026-03-31 — Checked devnet RPC failover behaviour
 - 2026-04-01 — Sketched error handling for RPC timeouts
 - 2026-04-02 — Read through spl-token instruction builders
