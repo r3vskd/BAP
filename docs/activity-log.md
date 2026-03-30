@@ -655,6 +655,7 @@ Day-to-day notes on the BAP token work.
 - 2026-03-30 — Rearranged helper ordering in backend
 - 2026-03-30 — Notes on mainnet cluster differences
 - 2026-03-30 — Noted authority signer requirements
+- 2026-03-30 — Checked devnet RPC failover behaviour
 - 2026-03-31 — Checked devnet RPC failover behaviour
 - 2026-04-01 — Sketched error handling for RPC timeouts
 - 2026-04-02 — Read through spl-token instruction builders
