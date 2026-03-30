@@ -640,6 +640,7 @@ Day-to-day notes on the BAP token work.
 - 2026-03-29 — Clarified freeze authority revoke ordering
 - 2026-03-29 — Checked decimals rounding on transfers
 - 2026-03-29 — Notes on Metaplex metadata layout
+- 2026-03-29 — Verified supply accounting after burn
 - 2026-03-30 — Looked at circulating supply math
 - 2026-03-31 — Checked devnet RPC failover behaviour
 - 2026-04-01 — Sketched error handling for RPC timeouts
