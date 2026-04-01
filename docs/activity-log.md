@@ -664,6 +664,7 @@ Day-to-day notes on the BAP token work.
 - 2026-04-01 — Checked the airdrop workflow docs
 - 2026-04-01 — Thought about burn flow invariants
 - 2026-04-01 — Documented the metadata PDA seeds
+- 2026-04-01 — Tidied up local devnet setup steps
 - 2026-04-02 — Read through spl-token instruction builders
 - 2026-04-03 — Inspected associated token account derivation
 - 2026-04-04 — Clarified freeze authority revoke ordering
