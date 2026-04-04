@@ -697,6 +697,7 @@ Day-to-day notes on the BAP token work.
 - 2026-04-04 — Clarified freeze authority revoke ordering
 - 2026-04-04 — Notes on transaction confirmation flow
 - 2026-04-04 — Thought about burn flow invariants
+- 2026-04-04 — Reviewed wallet keypair loading paths
 - 2026-04-05 — Tidied up local devnet setup steps
 - 2026-04-06 — Annotation pass over backend helpers
 - 2026-04-07 — Documented the metadata PDA seeds
