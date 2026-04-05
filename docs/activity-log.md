@@ -703,6 +703,7 @@ Day-to-day notes on the BAP token work.
 - 2026-04-05 — Cross-checked decimals handling in mint_to
 - 2026-04-05 — Checked the airdrop workflow docs
 - 2026-04-05 — Compared Token Program instruction sizes
+- 2026-04-05 — Notes on mainnet cluster differences
 - 2026-04-06 — Annotation pass over backend helpers
 - 2026-04-07 — Documented the metadata PDA seeds
 - 2026-04-08 — Sketched error handling for RPC timeouts
