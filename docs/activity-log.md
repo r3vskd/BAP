@@ -705,6 +705,7 @@ Day-to-day notes on the BAP token work.
 - 2026-04-05 — Compared Token Program instruction sizes
 - 2026-04-05 — Notes on mainnet cluster differences
 - 2026-04-05 — Thought about burn flow invariants
+- 2026-04-05 — Inspected associated token account derivation
 - 2026-04-06 — Annotation pass over backend helpers
 - 2026-04-07 — Documented the metadata PDA seeds
 - 2026-04-08 — Sketched error handling for RPC timeouts
