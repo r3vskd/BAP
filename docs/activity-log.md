@@ -711,6 +711,7 @@ Day-to-day notes on the BAP token work.
 - 2026-04-05 — Skimmed solders transaction signing paths
 - 2026-04-05 — Verified supply accounting after burn
 - 2026-04-05 — Compared devnet and mainnet commitment levels
+- 2026-04-05 — Followed the freeze authority remove path
 - 2026-04-06 — Annotation pass over backend helpers
 - 2026-04-07 — Documented the metadata PDA seeds
 - 2026-04-08 — Sketched error handling for RPC timeouts
