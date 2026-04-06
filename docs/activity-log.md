@@ -717,6 +717,7 @@ Day-to-day notes on the BAP token work.
 - 2026-04-05 — Reviewed confirmation retry logic
 - 2026-04-06 — Annotation pass over backend helpers
 - 2026-04-06 — Traced an associated token address case
+- 2026-04-06 — Looked at priority fee settings
 - 2026-04-07 — Documented the metadata PDA seeds
 - 2026-04-08 — Sketched error handling for RPC timeouts
 - 2026-04-09 — Inspected associated token account derivation
