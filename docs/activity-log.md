@@ -720,6 +720,7 @@ Day-to-day notes on the BAP token work.
 - 2026-04-06 — Looked at priority fee settings
 - 2026-04-06 — Compared Token Program instruction sizes
 - 2026-04-06 — Wrote up mint lifecycle edge cases
+- 2026-04-06 — Read through spl-token instruction builders
 - 2026-04-07 — Documented the metadata PDA seeds
 - 2026-04-08 — Sketched error handling for RPC timeouts
 - 2026-04-09 — Inspected associated token account derivation
