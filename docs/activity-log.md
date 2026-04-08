@@ -727,6 +727,7 @@ Day-to-day notes on the BAP token work.
 - 2026-04-07 — Noted authority signer requirements
 - 2026-04-07 — Read through spl-token instruction builders
 - 2026-04-07 — Wrote a short note on commitment levels
+- 2026-04-07 — Notes on transaction confirmation flow
 - 2026-04-08 — Sketched error handling for RPC timeouts
 - 2026-04-09 — Inspected associated token account derivation
 - 2026-04-10 — Looked at circulating supply math
