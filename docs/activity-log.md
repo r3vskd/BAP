@@ -735,6 +735,7 @@ Day-to-day notes on the BAP token work.
 - 2026-04-09 — Notes on transaction confirmation flow
 - 2026-04-09 — Traced an associated token address case
 - 2026-04-10 — Looked at circulating supply math
+- 2026-04-10 — Checked rent exemption math for mints
 - 2026-04-11 — Thought about burn flow invariants
 - 2026-04-12 — Notes on transaction confirmation flow
 - 2026-04-13 — Looked at circulating supply math
