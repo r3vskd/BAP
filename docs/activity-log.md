@@ -738,6 +738,7 @@ Day-to-day notes on the BAP token work.
 - 2026-04-10 — Checked rent exemption math for mints
 - 2026-04-10 — Checked the airdrop workflow docs
 - 2026-04-11 — Thought about burn flow invariants
+- 2026-04-11 — Verified supply accounting after burn
 - 2026-04-12 — Notes on transaction confirmation flow
 - 2026-04-13 — Looked at circulating supply math
 - 2026-04-14 — Tidied up local devnet setup steps
