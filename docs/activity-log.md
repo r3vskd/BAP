@@ -761,6 +761,7 @@ Day-to-day notes on the BAP token work.
 - 2026-04-13 — Checked decimals rounding on transfers
 - 2026-04-13 — Clarified freeze authority revoke ordering
 - 2026-04-13 — Documented the metadata PDA seeds
+- 2026-04-13 — Looked at priority fee settings
 - 2026-04-14 — Tidied up local devnet setup steps
 - 2026-04-15 — Wrote up mint lifecycle edge cases
 - 2026-04-16 — Drafted notes on compute budget instructions
