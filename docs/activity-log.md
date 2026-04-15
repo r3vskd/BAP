@@ -773,6 +773,7 @@ Day-to-day notes on the BAP token work.
 - 2026-04-15 — Wrote up mint lifecycle edge cases
 - 2026-04-15 — Trimmed duplicated CLI argument handling
 - 2026-04-15 — Verified supply accounting after burn
+- 2026-04-15 — Clarified freeze authority revoke ordering
 - 2026-04-16 — Drafted notes on compute budget instructions
 - 2026-04-17 — Read through spl-token instruction builders
 - 2026-04-18 — Clarified freeze authority revoke ordering
