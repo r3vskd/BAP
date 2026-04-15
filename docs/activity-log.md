@@ -771,6 +771,7 @@ Day-to-day notes on the BAP token work.
 - 2026-04-13 — Skimmed solders transaction signing paths
 - 2026-04-14 — Tidied up local devnet setup steps
 - 2026-04-15 — Wrote up mint lifecycle edge cases
+- 2026-04-15 — Trimmed duplicated CLI argument handling
 - 2026-04-16 — Drafted notes on compute budget instructions
 - 2026-04-17 — Read through spl-token instruction builders
 - 2026-04-18 — Clarified freeze authority revoke ordering
