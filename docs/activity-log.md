@@ -141,3 +141,4 @@ Day-to-day notes on the BAP token work.
 - 2026-04-13 — Looked at circulating supply math
 - 2026-04-14 — Tidied up local devnet setup steps
 - 2026-04-15 — Wrote up mint lifecycle edge cases
+- 2026-04-16 — Drafted notes on compute budget instructions
