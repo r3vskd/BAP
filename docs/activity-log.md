@@ -784,6 +784,7 @@ Day-to-day notes on the BAP token work.
 - 2026-04-16 — Compared devnet and mainnet commitment levels
 - 2026-04-16 — Noted RPC rate limit behaviour on devnet
 - 2026-04-17 — Read through spl-token instruction builders
+- 2026-04-17 — Looked at circulating supply math
 - 2026-04-18 — Clarified freeze authority revoke ordering
 - 2026-04-19 — Annotation pass over backend helpers
 - 2026-04-20 — Trimmed duplicated CLI argument handling
