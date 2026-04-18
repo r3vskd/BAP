@@ -787,6 +787,7 @@ Day-to-day notes on the BAP token work.
 - 2026-04-17 — Looked at circulating supply math
 - 2026-04-18 — Clarified freeze authority revoke ordering
 - 2026-04-18 — Checked decimals rounding on transfers
+- 2026-04-18 — Documented the metadata PDA seeds
 - 2026-04-19 — Annotation pass over backend helpers
 - 2026-04-20 — Trimmed duplicated CLI argument handling
 - 2026-04-21 — Compared devnet and mainnet commitment levels
