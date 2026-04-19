@@ -790,6 +790,7 @@ Day-to-day notes on the BAP token work.
 - 2026-04-18 — Documented the metadata PDA seeds
 - 2026-04-18 — Wrote examples for the burn command
 - 2026-04-18 — Traced metadata PDA derivation again
+- 2026-04-18 — Checked devnet RPC failover behaviour
 - 2026-04-19 — Annotation pass over backend helpers
 - 2026-04-20 — Trimmed duplicated CLI argument handling
 - 2026-04-21 — Compared devnet and mainnet commitment levels
