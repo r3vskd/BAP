@@ -148,3 +148,4 @@ Day-to-day notes on the BAP token work.
 - 2026-04-20 — Trimmed duplicated CLI argument handling
 - 2026-04-21 — Compared devnet and mainnet commitment levels
 - 2026-04-22 — Tidied up local devnet setup steps
+- 2026-04-23 — Looked at circulating supply math
