@@ -821,6 +821,7 @@ Day-to-day notes on the BAP token work.
 - 2026-04-23 — Looked at priority fee settings
 - 2026-04-23 — Followed the freeze authority remove path
 - 2026-04-23 — Rearranged helper ordering in backend
+- 2026-04-23 — Notes on mainnet cluster differences
 - 2026-04-24 — Checked devnet RPC failover behaviour
 - 2026-04-25 — Checked devnet RPC failover behaviour
 - 2026-04-26 — Clarified freeze authority revoke ordering
