@@ -825,6 +825,7 @@ Day-to-day notes on the BAP token work.
 - 2026-04-23 — Reviewed SPL Token authority model
 - 2026-04-23 — Read the solders instruction constructors
 - 2026-04-23 — Refined the CLI help text
+- 2026-04-23 — Outlined the metadata update instruction
 - 2026-04-24 — Checked devnet RPC failover behaviour
 - 2026-04-25 — Checked devnet RPC failover behaviour
 - 2026-04-26 — Clarified freeze authority revoke ordering
