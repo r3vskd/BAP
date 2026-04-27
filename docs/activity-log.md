@@ -151,3 +151,4 @@ Day-to-day notes on the BAP token work.
 - 2026-04-23 — Looked at circulating supply math
 - 2026-04-24 — Checked devnet RPC failover behaviour
 - 2026-04-25 — Checked devnet RPC failover behaviour
+- 2026-04-26 — Clarified freeze authority revoke ordering
