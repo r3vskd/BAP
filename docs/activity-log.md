@@ -152,3 +152,4 @@ Day-to-day notes on the BAP token work.
 - 2026-04-24 — Checked devnet RPC failover behaviour
 - 2026-04-25 — Checked devnet RPC failover behaviour
 - 2026-04-26 — Clarified freeze authority revoke ordering
+- 2026-04-27 — Skimmed solders transaction signing paths
