@@ -836,6 +836,7 @@ Day-to-day notes on the BAP token work.
 - 2026-04-27 — Wrote up mint lifecycle edge cases
 - 2026-04-28 — Notes on Metaplex metadata layout
 - 2026-04-28 — Checked decimals rounding on transfers
+- 2026-04-28 — Traced metadata PDA derivation again
 - 2026-04-29 — Skimmed solders transaction signing paths
 - 2026-04-30 — Skimmed solders transaction signing paths
 - 2026-05-01 — Inspected associated token account derivation
