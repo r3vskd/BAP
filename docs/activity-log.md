@@ -840,6 +840,7 @@ Day-to-day notes on the BAP token work.
 - 2026-04-28 — Followed the freeze authority remove path
 - 2026-04-29 — Skimmed solders transaction signing paths
 - 2026-04-29 — Reread the mint account layout offsets
+- 2026-04-29 — Traced an associated token address case
 - 2026-04-30 — Skimmed solders transaction signing paths
 - 2026-05-01 — Inspected associated token account derivation
 - 2026-05-02 — Annotation pass over backend helpers
