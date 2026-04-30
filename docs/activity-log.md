@@ -854,6 +854,7 @@ Day-to-day notes on the BAP token work.
 - 2026-04-30 — Checked devnet RPC failover behaviour
 - 2026-04-30 — Checked error messages for missing keypair
 - 2026-04-30 — Compared Token Program instruction sizes
+- 2026-04-30 — Clarified freeze authority revoke ordering
 - 2026-05-01 — Inspected associated token account derivation
 - 2026-05-02 — Annotation pass over backend helpers
 - 2026-05-03 — Documented the metadata PDA seeds
