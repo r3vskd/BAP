@@ -852,6 +852,7 @@ Day-to-day notes on the BAP token work.
 - 2026-04-30 — Verified supply accounting after burn
 - 2026-04-30 — Tidied up local devnet setup steps
 - 2026-04-30 — Checked devnet RPC failover behaviour
+- 2026-04-30 — Checked error messages for missing keypair
 - 2026-05-01 — Inspected associated token account derivation
 - 2026-05-02 — Annotation pass over backend helpers
 - 2026-05-03 — Documented the metadata PDA seeds
