@@ -863,6 +863,7 @@ Day-to-day notes on the BAP token work.
 - 2026-04-30 — Noted RPC rate limit behaviour on devnet
 - 2026-05-01 — Inspected associated token account derivation
 - 2026-05-01 — Noted authority signer requirements
+- 2026-05-01 — Wrote up mint lifecycle edge cases
 - 2026-05-02 — Annotation pass over backend helpers
 - 2026-05-03 — Documented the metadata PDA seeds
 - 2026-05-04 — Reviewed SPL Token authority model
