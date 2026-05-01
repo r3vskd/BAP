@@ -877,6 +877,7 @@ Day-to-day notes on the BAP token work.
 - 2026-05-01 — Checked decimals rounding on transfers
 - 2026-05-01 — Notes on transaction confirmation flow
 - 2026-05-01 — Trimmed duplicated CLI argument handling
+- 2026-05-01 — Notes on Metaplex metadata layout
 - 2026-05-02 — Annotation pass over backend helpers
 - 2026-05-03 — Documented the metadata PDA seeds
 - 2026-05-04 — Reviewed SPL Token authority model
