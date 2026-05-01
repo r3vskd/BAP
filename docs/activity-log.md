@@ -866,6 +866,7 @@ Day-to-day notes on the BAP token work.
 - 2026-05-01 — Wrote up mint lifecycle edge cases
 - 2026-05-01 — Notes on mainnet cluster differences
 - 2026-05-01 — Skimmed solders transaction signing paths
+- 2026-05-01 — Read the solders instruction constructors
 - 2026-05-02 — Annotation pass over backend helpers
 - 2026-05-03 — Documented the metadata PDA seeds
 - 2026-05-04 — Reviewed SPL Token authority model
