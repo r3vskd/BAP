@@ -894,6 +894,7 @@ Day-to-day notes on the BAP token work.
 - 2026-05-05 — Noted authority signer requirements
 - 2026-05-05 — Compared Token Program instruction sizes
 - 2026-05-05 — Trimmed duplicated CLI argument handling
+- 2026-05-05 — Cleaned up duplicated pubkey parsing
 - 2026-05-06 — Looked at circulating supply math
 - 2026-05-07 — Notes on Metaplex metadata layout
 - 2026-05-08 — Documented the metadata PDA seeds
