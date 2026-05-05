@@ -899,6 +899,7 @@ Day-to-day notes on the BAP token work.
 - 2026-05-05 — Checked decimals rounding on transfers
 - 2026-05-05 — Sketched the token account creation flow
 - 2026-05-05 — Rearranged helper ordering in backend
+- 2026-05-05 — Read the solders instruction constructors
 - 2026-05-06 — Looked at circulating supply math
 - 2026-05-07 — Notes on Metaplex metadata layout
 - 2026-05-08 — Documented the metadata PDA seeds
