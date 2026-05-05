@@ -160,3 +160,4 @@ Day-to-day notes on the BAP token work.
 - 2026-05-02 — Annotation pass over backend helpers
 - 2026-05-03 — Documented the metadata PDA seeds
 - 2026-05-04 — Reviewed SPL Token authority model
+- 2026-05-05 — Clarified freeze authority revoke ordering
