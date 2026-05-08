@@ -907,6 +907,7 @@ Day-to-day notes on the BAP token work.
 - 2026-05-05 — Looked at circulating supply math
 - 2026-05-06 — Looked at circulating supply math
 - 2026-05-07 — Notes on Metaplex metadata layout
+- 2026-05-07 — Tidied up local devnet setup steps
 - 2026-05-08 — Documented the metadata PDA seeds
 - 2026-05-09 — Reviewed SPL Token authority model
 - 2026-05-10 — Read through spl-token instruction builders
