@@ -918,6 +918,7 @@ Day-to-day notes on the BAP token work.
 - 2026-05-10 — Looked at priority fee settings
 - 2026-05-10 — Checked decimals rounding on transfers
 - 2026-05-10 — Cross-checked decimals handling in mint_to
+- 2026-05-10 — Noted RPC rate limit behaviour on devnet
 - 2026-05-11 — Cross-checked decimals handling in mint_to
 - 2026-05-12 — Drafted notes on compute budget instructions
 - 2026-05-13 — Clarified freeze authority revoke ordering
