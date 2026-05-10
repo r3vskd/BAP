@@ -920,6 +920,7 @@ Day-to-day notes on the BAP token work.
 - 2026-05-10 — Cross-checked decimals handling in mint_to
 - 2026-05-10 — Noted RPC rate limit behaviour on devnet
 - 2026-05-10 — Rearranged helper ordering in backend
+- 2026-05-10 — Reviewed wallet keypair loading paths
 - 2026-05-11 — Cross-checked decimals handling in mint_to
 - 2026-05-12 — Drafted notes on compute budget instructions
 - 2026-05-13 — Clarified freeze authority revoke ordering
