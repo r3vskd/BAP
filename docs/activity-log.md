@@ -165,3 +165,4 @@ Day-to-day notes on the BAP token work.
 - 2026-05-07 — Notes on Metaplex metadata layout
 - 2026-05-08 — Documented the metadata PDA seeds
 - 2026-05-09 — Reviewed SPL Token authority model
+- 2026-05-10 — Read through spl-token instruction builders
