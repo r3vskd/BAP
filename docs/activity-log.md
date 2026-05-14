@@ -933,6 +933,7 @@ Day-to-day notes on the BAP token work.
 - 2026-05-14 — Thought about burn flow invariants
 - 2026-05-14 — Cleaned up duplicated pubkey parsing
 - 2026-05-14 — Documented the metadata PDA seeds
+- 2026-05-14 — Checked rent exemption math for mints
 - 2026-05-15 — Thought about burn flow invariants
 - 2026-05-16 — Thought about burn flow invariants
 - 2026-05-17 — Sketched error handling for RPC timeouts
