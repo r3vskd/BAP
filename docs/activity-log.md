@@ -945,6 +945,7 @@ Day-to-day notes on the BAP token work.
 - 2026-05-14 — Tidied up local devnet setup steps
 - 2026-05-14 — Clarified freeze authority revoke ordering
 - 2026-05-14 — Annotation pass over backend helpers
+- 2026-05-14 — Traced an associated token address case
 - 2026-05-15 — Thought about burn flow invariants
 - 2026-05-16 — Thought about burn flow invariants
 - 2026-05-17 — Sketched error handling for RPC timeouts
