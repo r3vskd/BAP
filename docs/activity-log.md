@@ -953,6 +953,7 @@ Day-to-day notes on the BAP token work.
 - 2026-05-15 — Refined the CLI help text
 - 2026-05-15 — Wrote up mint lifecycle edge cases
 - 2026-05-15 — Compared devnet and mainnet commitment levels
+- 2026-05-15 — Notes on mainnet cluster differences
 - 2026-05-16 — Thought about burn flow invariants
 - 2026-05-17 — Sketched error handling for RPC timeouts
 - 2026-05-18 — Thought about burn flow invariants
