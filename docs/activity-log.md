@@ -974,6 +974,7 @@ Day-to-day notes on the BAP token work.
 - 2026-05-19 — Reviewed transfer destination creation
 - 2026-05-19 — Traced metadata PDA derivation again
 - 2026-05-19 — Cleaned up duplicated pubkey parsing
+- 2026-05-19 — Wrote up mint lifecycle edge cases
 - 2026-05-20 — Checked devnet RPC failover behaviour
 - 2026-05-21 — Documented the metadata PDA seeds
 - 2026-05-22 — Skimmed solders transaction signing paths
