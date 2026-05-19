@@ -967,6 +967,7 @@ Day-to-day notes on the BAP token work.
 - 2026-05-18 — Thought about burn flow invariants
 - 2026-05-18 — Checked devnet RPC failover behaviour
 - 2026-05-19 — Cross-checked decimals handling in mint_to
+- 2026-05-19 — Wrote a short note on commitment levels
 - 2026-05-20 — Checked devnet RPC failover behaviour
 - 2026-05-21 — Documented the metadata PDA seeds
 - 2026-05-22 — Skimmed solders transaction signing paths
