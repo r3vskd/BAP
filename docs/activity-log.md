@@ -985,6 +985,7 @@ Day-to-day notes on the BAP token work.
 - 2026-05-21 — Rearranged helper ordering in backend
 - 2026-05-21 — Reviewed confirmation retry logic
 - 2026-05-21 — Drafted notes on compute budget instructions
+- 2026-05-21 — Reviewed transfer destination creation
 - 2026-05-22 — Skimmed solders transaction signing paths
 - 2026-05-23 — Trimmed duplicated CLI argument handling
 - 2026-05-24 — Annotation pass over backend helpers
