@@ -992,6 +992,7 @@ Day-to-day notes on the BAP token work.
 - 2026-05-21 — Compared devnet and mainnet commitment levels
 - 2026-05-21 — Verified supply accounting after burn
 - 2026-05-21 — Checked error messages for missing keypair
+- 2026-05-21 — Skimmed solders transaction signing paths
 - 2026-05-22 — Skimmed solders transaction signing paths
 - 2026-05-23 — Trimmed duplicated CLI argument handling
 - 2026-05-24 — Annotation pass over backend helpers
