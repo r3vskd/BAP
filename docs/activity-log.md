@@ -1002,6 +1002,7 @@ Day-to-day notes on the BAP token work.
 - 2026-05-25 — Noted RPC rate limit behaviour on devnet
 - 2026-05-25 — Sketched error handling for RPC timeouts
 - 2026-05-26 — Clarified freeze authority revoke ordering
+- 2026-05-26 — Sketched error handling for RPC timeouts
 - 2026-05-27 — Cross-checked decimals handling in mint_to
 - 2026-05-28 — Looked at circulating supply math
 - 2026-05-29 — Looked at circulating supply math
