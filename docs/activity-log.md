@@ -1005,6 +1005,7 @@ Day-to-day notes on the BAP token work.
 - 2026-05-26 — Sketched error handling for RPC timeouts
 - 2026-05-26 — Refined the CLI help text
 - 2026-05-26 — Checked the airdrop workflow docs
+- 2026-05-26 — Wrote up mint lifecycle edge cases
 - 2026-05-27 — Cross-checked decimals handling in mint_to
 - 2026-05-28 — Looked at circulating supply math
 - 2026-05-29 — Looked at circulating supply math
