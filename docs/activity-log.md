@@ -1017,6 +1017,7 @@ Day-to-day notes on the BAP token work.
 - 2026-05-27 — Notes on transaction confirmation flow
 - 2026-05-27 — Skimmed solders transaction signing paths
 - 2026-05-27 — Checked devnet RPC failover behaviour
+- 2026-05-27 — Looked at circulating supply math
 - 2026-05-28 — Looked at circulating supply math
 - 2026-05-29 — Looked at circulating supply math
 - 2026-05-30 — Tidied up local devnet setup steps
