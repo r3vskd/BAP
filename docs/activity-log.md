@@ -1022,6 +1022,7 @@ Day-to-day notes on the BAP token work.
 - 2026-05-27 — Tidied up local devnet setup steps
 - 2026-05-27 — Traced an associated token address case
 - 2026-05-27 — Documented the metadata PDA seeds
+- 2026-05-27 — Checked the airdrop workflow docs
 - 2026-05-28 — Looked at circulating supply math
 - 2026-05-29 — Looked at circulating supply math
 - 2026-05-30 — Tidied up local devnet setup steps
