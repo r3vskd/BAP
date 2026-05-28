@@ -1042,6 +1042,7 @@ Day-to-day notes on the BAP token work.
 - 2026-05-28 — Traced metadata PDA derivation again
 - 2026-05-28 — Noted authority signer requirements
 - 2026-05-28 — Drafted notes on compute budget instructions
+- 2026-05-28 — Rearranged helper ordering in backend
 - 2026-05-29 — Looked at circulating supply math
 - 2026-05-30 — Tidied up local devnet setup steps
 - 2026-05-31 — Inspected associated token account derivation
