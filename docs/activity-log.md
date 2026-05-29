@@ -1052,6 +1052,7 @@ Day-to-day notes on the BAP token work.
 - 2026-05-29 — Looked at circulating supply math
 - 2026-05-29 — Cross-checked decimals handling in mint_to
 - 2026-05-29 — Traced an associated token address case
+- 2026-05-29 — Checked devnet RPC failover behaviour
 - 2026-05-30 — Tidied up local devnet setup steps
 - 2026-05-31 — Inspected associated token account derivation
 - 2026-06-01 — Skimmed solders transaction signing paths
