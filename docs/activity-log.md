@@ -1066,6 +1066,7 @@ Day-to-day notes on the BAP token work.
 - 2026-06-01 — Noted authority signer requirements
 - 2026-06-01 — Reviewed SPL Token authority model
 - 2026-06-01 — Sketched error handling for RPC timeouts
+- 2026-06-01 — Notes on mainnet cluster differences
 - 2026-06-02 — Skimmed solders transaction signing paths
 - 2026-06-03 — Reviewed SPL Token authority model
 - 2026-06-04 — Tidied up local devnet setup steps
