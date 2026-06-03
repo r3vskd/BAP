@@ -1081,6 +1081,7 @@ Day-to-day notes on the BAP token work.
 - 2026-06-03 — Skimmed solders transaction signing paths
 - 2026-06-03 — Documented the metadata PDA seeds
 - 2026-06-03 — Drafted notes on compute budget instructions
+- 2026-06-03 — Trimmed duplicated CLI argument handling
 - 2026-06-04 — Tidied up local devnet setup steps
 - 2026-06-05 — Wrote up mint lifecycle edge cases
 - 2026-06-07 — Trimmed duplicated CLI argument handling
