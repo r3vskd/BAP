@@ -1087,6 +1087,7 @@ Day-to-day notes on the BAP token work.
 - 2026-06-03 — Compared devnet and mainnet commitment levels
 - 2026-06-03 — Checked rent exemption math for mints
 - 2026-06-04 — Tidied up local devnet setup steps
+- 2026-06-04 — Checked the airdrop workflow docs
 - 2026-06-05 — Wrote up mint lifecycle edge cases
 - 2026-06-07 — Trimmed duplicated CLI argument handling
 - 2026-06-08 — Drafted notes on compute budget instructions
