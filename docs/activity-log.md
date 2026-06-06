@@ -1114,6 +1114,7 @@ Day-to-day notes on the BAP token work.
 - 2026-06-05 — Checked decimals rounding on transfers
 - 2026-06-05 — Read through spl-token instruction builders
 - 2026-06-05 — Reviewed transfer destination creation
+- 2026-06-05 — Noted RPC rate limit behaviour on devnet
 - 2026-06-07 — Trimmed duplicated CLI argument handling
 - 2026-06-08 — Drafted notes on compute budget instructions
 - 2026-06-09 — Thought about burn flow invariants
