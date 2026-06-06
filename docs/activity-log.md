@@ -1117,6 +1117,7 @@ Day-to-day notes on the BAP token work.
 - 2026-06-05 — Noted RPC rate limit behaviour on devnet
 - 2026-06-06 — Compared devnet and mainnet commitment levels
 - 2026-06-06 — Clarified freeze authority revoke ordering
+- 2026-06-06 — Outlined the metadata update instruction
 - 2026-06-07 — Trimmed duplicated CLI argument handling
 - 2026-06-08 — Drafted notes on compute budget instructions
 - 2026-06-09 — Thought about burn flow invariants
