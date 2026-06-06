@@ -1120,6 +1120,7 @@ Day-to-day notes on the BAP token work.
 - 2026-06-06 — Outlined the metadata update instruction
 - 2026-06-06 — Skimmed solders transaction signing paths
 - 2026-06-06 — Notes on transaction confirmation flow
+- 2026-06-06 — Wrote examples for the burn command
 - 2026-06-07 — Trimmed duplicated CLI argument handling
 - 2026-06-08 — Drafted notes on compute budget instructions
 - 2026-06-09 — Thought about burn flow invariants
