@@ -1124,6 +1124,7 @@ Day-to-day notes on the BAP token work.
 - 2026-06-06 — Traced an associated token address case
 - 2026-06-06 — Wrote a short note on commitment levels
 - 2026-06-06 — Trimmed duplicated CLI argument handling
+- 2026-06-06 — Sketched the token account creation flow
 - 2026-06-07 — Trimmed duplicated CLI argument handling
 - 2026-06-08 — Drafted notes on compute budget instructions
 - 2026-06-09 — Thought about burn flow invariants
