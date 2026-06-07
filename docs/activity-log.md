@@ -1130,6 +1130,7 @@ Day-to-day notes on the BAP token work.
 - 2026-06-06 — Cross-checked decimals handling in mint_to
 - 2026-06-06 — Followed the freeze authority remove path
 - 2026-06-06 — Looked at circulating supply math
+- 2026-06-06 — Notes on mainnet cluster differences
 - 2026-06-07 — Trimmed duplicated CLI argument handling
 - 2026-06-08 — Drafted notes on compute budget instructions
 - 2026-06-09 — Thought about burn flow invariants
