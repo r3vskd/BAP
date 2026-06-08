@@ -1153,6 +1153,7 @@ Day-to-day notes on the BAP token work.
 - 2026-06-08 — Trimmed duplicated CLI argument handling
 - 2026-06-08 — Wrote up mint lifecycle edge cases
 - 2026-06-08 — Notes on transaction confirmation flow
+- 2026-06-08 — Rearranged helper ordering in backend
 - 2026-06-09 — Thought about burn flow invariants
 - 2026-06-10 — Notes on transaction confirmation flow
 - 2026-06-11 — Notes on Metaplex metadata layout
