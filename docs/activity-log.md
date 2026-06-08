@@ -1141,6 +1141,7 @@ Day-to-day notes on the BAP token work.
 - 2026-06-07 — Noted authority signer requirements
 - 2026-06-07 — Checked rent exemption math for mints
 - 2026-06-07 — Verified supply accounting after burn
+- 2026-06-07 — Followed the freeze authority remove path
 - 2026-06-08 — Drafted notes on compute budget instructions
 - 2026-06-09 — Thought about burn flow invariants
 - 2026-06-10 — Notes on transaction confirmation flow
