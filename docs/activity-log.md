@@ -1150,6 +1150,7 @@ Day-to-day notes on the BAP token work.
 - 2026-06-07 — Annotation pass over backend helpers
 - 2026-06-08 — Drafted notes on compute budget instructions
 - 2026-06-08 — Annotation pass over backend helpers
+- 2026-06-08 — Trimmed duplicated CLI argument handling
 - 2026-06-09 — Thought about burn flow invariants
 - 2026-06-10 — Notes on transaction confirmation flow
 - 2026-06-11 — Notes on Metaplex metadata layout
