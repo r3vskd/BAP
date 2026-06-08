@@ -1156,6 +1156,7 @@ Day-to-day notes on the BAP token work.
 - 2026-06-08 — Rearranged helper ordering in backend
 - 2026-06-08 — Noted RPC rate limit behaviour on devnet
 - 2026-06-08 — Checked the airdrop workflow docs
+- 2026-06-08 — Checked decimals rounding on transfers
 - 2026-06-09 — Thought about burn flow invariants
 - 2026-06-10 — Notes on transaction confirmation flow
 - 2026-06-11 — Notes on Metaplex metadata layout
