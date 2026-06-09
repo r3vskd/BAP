@@ -1173,6 +1173,7 @@ Day-to-day notes on the BAP token work.
 - 2026-06-09 — Wrote a short note on commitment levels
 - 2026-06-09 — Sketched the token account creation flow
 - 2026-06-09 — Read the solders instruction constructors
+- 2026-06-09 — Checked rent exemption math for mints
 - 2026-06-10 — Notes on transaction confirmation flow
 - 2026-06-11 — Notes on Metaplex metadata layout
 - 2026-06-12 — Wrote up mint lifecycle edge cases
