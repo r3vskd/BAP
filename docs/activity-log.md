@@ -1171,6 +1171,7 @@ Day-to-day notes on the BAP token work.
 - 2026-06-09 — Tidied up local devnet setup steps
 - 2026-06-09 — Outlined the metadata update instruction
 - 2026-06-09 — Wrote a short note on commitment levels
+- 2026-06-09 — Sketched the token account creation flow
 - 2026-06-10 — Notes on transaction confirmation flow
 - 2026-06-11 — Notes on Metaplex metadata layout
 - 2026-06-12 — Wrote up mint lifecycle edge cases
