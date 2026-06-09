@@ -1164,6 +1164,7 @@ Day-to-day notes on the BAP token work.
 - 2026-06-08 — Compared Token Program instruction sizes
 - 2026-06-08 — Skimmed solders transaction signing paths
 - 2026-06-08 — Cross-checked decimals handling in mint_to
+- 2026-06-08 — Wrote examples for the burn command
 - 2026-06-09 — Thought about burn flow invariants
 - 2026-06-10 — Notes on transaction confirmation flow
 - 2026-06-11 — Notes on Metaplex metadata layout
