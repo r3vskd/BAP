@@ -1192,6 +1192,7 @@ Day-to-day notes on the BAP token work.
 - 2026-06-12 — Noted RPC rate limit behaviour on devnet
 - 2026-06-12 — Checked error messages for missing keypair
 - 2026-06-12 — Refined the CLI help text
+- 2026-06-12 — Checked devnet RPC failover behaviour
 - 2026-06-13 — Checked devnet RPC failover behaviour
 - 2026-06-14 — Drafted notes on compute budget instructions
 - 2026-06-15 — Checked devnet RPC failover behaviour
