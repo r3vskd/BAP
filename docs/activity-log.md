@@ -1187,6 +1187,7 @@ Day-to-day notes on the BAP token work.
 - 2026-06-10 — Trimmed duplicated CLI argument handling
 - 2026-06-11 — Notes on Metaplex metadata layout
 - 2026-06-11 — Trimmed duplicated CLI argument handling
+- 2026-06-11 — Wrote a short note on commitment levels
 - 2026-06-12 — Wrote up mint lifecycle edge cases
 - 2026-06-13 — Checked devnet RPC failover behaviour
 - 2026-06-14 — Drafted notes on compute budget instructions
