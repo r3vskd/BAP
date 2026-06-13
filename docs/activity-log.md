@@ -1202,6 +1202,7 @@ Day-to-day notes on the BAP token work.
 - 2026-06-12 — Clarified freeze authority revoke ordering
 - 2026-06-12 — Reviewed transfer destination creation
 - 2026-06-12 — Tidied up local devnet setup steps
+- 2026-06-12 — Checked the airdrop workflow docs
 - 2026-06-13 — Checked devnet RPC failover behaviour
 - 2026-06-14 — Drafted notes on compute budget instructions
 - 2026-06-15 — Checked devnet RPC failover behaviour
