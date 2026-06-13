@@ -1199,6 +1199,7 @@ Day-to-day notes on the BAP token work.
 - 2026-06-12 — Wrote a short note on commitment levels
 - 2026-06-12 — Read through spl-token instruction builders
 - 2026-06-12 — Checked decimals rounding on transfers
+- 2026-06-12 — Clarified freeze authority revoke ordering
 - 2026-06-13 — Checked devnet RPC failover behaviour
 - 2026-06-14 — Drafted notes on compute budget instructions
 - 2026-06-15 — Checked devnet RPC failover behaviour
