@@ -198,3 +198,4 @@ Day-to-day notes on the BAP token work.
 - 2026-06-10 — Notes on transaction confirmation flow
 - 2026-06-11 — Notes on Metaplex metadata layout
 - 2026-06-12 — Wrote up mint lifecycle edge cases
+- 2026-06-13 — Checked devnet RPC failover behaviour
