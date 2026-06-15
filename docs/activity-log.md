@@ -1209,6 +1209,7 @@ Day-to-day notes on the BAP token work.
 - 2026-06-14 — Drafted notes on compute budget instructions
 - 2026-06-14 — Traced an associated token address case
 - 2026-06-15 — Checked devnet RPC failover behaviour
+- 2026-06-15 — Annotation pass over backend helpers
 - 2026-06-16 — Drafted notes on compute budget instructions
 - 2026-06-17 — Documented the metadata PDA seeds
 - 2026-06-18 — Notes on transaction confirmation flow
