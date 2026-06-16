@@ -1231,6 +1231,7 @@ Day-to-day notes on the BAP token work.
 - 2026-06-15 — Compared Token Program instruction sizes
 - 2026-06-15 — Clarified freeze authority revoke ordering
 - 2026-06-16 — Drafted notes on compute budget instructions
+- 2026-06-16 — Cross-checked decimals handling in mint_to
 - 2026-06-17 — Documented the metadata PDA seeds
 - 2026-06-18 — Notes on transaction confirmation flow
 - 2026-06-19 — Read through spl-token instruction builders
