@@ -1222,6 +1222,7 @@ Day-to-day notes on the BAP token work.
 - 2026-06-15 — Traced metadata PDA derivation again
 - 2026-06-15 — Notes on Metaplex metadata layout
 - 2026-06-15 — Reviewed transfer destination creation
+- 2026-06-15 — Wrote examples for the burn command
 - 2026-06-16 — Drafted notes on compute budget instructions
 - 2026-06-17 — Documented the metadata PDA seeds
 - 2026-06-18 — Notes on transaction confirmation flow
