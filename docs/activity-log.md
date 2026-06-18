@@ -1248,6 +1248,7 @@ Day-to-day notes on the BAP token work.
 - 2026-06-17 — Notes on transaction confirmation flow
 - 2026-06-17 — Reviewed wallet keypair loading paths
 - 2026-06-17 — Cleaned up duplicated pubkey parsing
+- 2026-06-17 — Checked the airdrop workflow docs
 - 2026-06-18 — Notes on transaction confirmation flow
 - 2026-06-19 — Read through spl-token instruction builders
 - 2026-06-20 — Sketched error handling for RPC timeouts
