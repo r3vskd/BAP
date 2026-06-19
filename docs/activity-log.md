@@ -1271,6 +1271,7 @@ Day-to-day notes on the BAP token work.
 - 2026-06-19 — Reviewed SPL Token authority model
 - 2026-06-19 — Sketched error handling for RPC timeouts
 - 2026-06-19 — Followed the freeze authority remove path
+- 2026-06-19 — Looked at priority fee settings
 - 2026-06-20 — Sketched error handling for RPC timeouts
 - 2026-06-21 — Notes on transaction confirmation flow
 - 2026-06-22 — Checked devnet RPC failover behaviour
