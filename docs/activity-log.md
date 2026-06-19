@@ -1263,6 +1263,7 @@ Day-to-day notes on the BAP token work.
 - 2026-06-19 — Read through spl-token instruction builders
 - 2026-06-19 — Annotation pass over backend helpers
 - 2026-06-19 — Refined the CLI help text
+- 2026-06-19 — Noted authority signer requirements
 - 2026-06-20 — Sketched error handling for RPC timeouts
 - 2026-06-21 — Notes on transaction confirmation flow
 - 2026-06-22 — Checked devnet RPC failover behaviour
