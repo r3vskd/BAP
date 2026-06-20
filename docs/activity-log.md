@@ -205,3 +205,4 @@ Day-to-day notes on the BAP token work.
 - 2026-06-17 — Documented the metadata PDA seeds
 - 2026-06-18 — Notes on transaction confirmation flow
 - 2026-06-19 — Read through spl-token instruction builders
+- 2026-06-20 — Sketched error handling for RPC timeouts
