@@ -1284,6 +1284,7 @@ Day-to-day notes on the BAP token work.
 - 2026-06-21 — Notes on transaction confirmation flow
 - 2026-06-22 — Checked devnet RPC failover behaviour
 - 2026-06-22 — Sketched the token account creation flow
+- 2026-06-22 — Notes on Metaplex metadata layout
 - 2026-06-23 — Cross-checked decimals handling in mint_to
 - 2026-06-24 — Trimmed duplicated CLI argument handling
 - 2026-06-25 — Notes on transaction confirmation flow
