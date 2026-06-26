@@ -1297,6 +1297,7 @@ Day-to-day notes on the BAP token work.
 - 2026-06-25 — Noted authority signer requirements
 - 2026-06-25 — Sketched error handling for RPC timeouts
 - 2026-06-25 — Skimmed solders transaction signing paths
+- 2026-06-25 — Reread the mint account layout offsets
 - 2026-06-26 — Notes on transaction confirmation flow
 - 2026-06-27 — Read through spl-token instruction builders
 - 2026-06-28 — Trimmed duplicated CLI argument handling
