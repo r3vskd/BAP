@@ -212,3 +212,4 @@ Day-to-day notes on the BAP token work.
 - 2026-06-24 — Trimmed duplicated CLI argument handling
 - 2026-06-25 — Notes on transaction confirmation flow
 - 2026-06-26 — Notes on transaction confirmation flow
+- 2026-06-27 — Read through spl-token instruction builders
