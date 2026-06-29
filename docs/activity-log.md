@@ -1304,6 +1304,7 @@ Day-to-day notes on the BAP token work.
 - 2026-06-28 — Followed the freeze authority remove path
 - 2026-06-28 — Reviewed SPL Token authority model
 - 2026-06-28 — Wrote up mint lifecycle edge cases
+- 2026-06-28 — Checked decimals rounding on transfers
 - 2026-06-29 — Reviewed SPL Token authority model
 - 2026-06-30 — Annotation pass over backend helpers
 - 2026-07-01 — Cross-checked decimals handling in mint_to
