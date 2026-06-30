@@ -1310,6 +1310,7 @@ Day-to-day notes on the BAP token work.
 - 2026-06-29 — Reread the mint account layout offsets
 - 2026-06-29 — Documented the metadata PDA seeds
 - 2026-06-29 — Verified supply accounting after burn
+- 2026-06-29 — Checked error messages for missing keypair
 - 2026-06-30 — Annotation pass over backend helpers
 - 2026-07-01 — Cross-checked decimals handling in mint_to
 - 2026-07-02 — Documented the metadata PDA seeds
