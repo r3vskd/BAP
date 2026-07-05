@@ -1328,6 +1328,7 @@ Day-to-day notes on the BAP token work.
 - 2026-07-05 — Reviewed confirmation retry logic
 - 2026-07-05 — Verified supply accounting after burn
 - 2026-07-05 — Checked the airdrop workflow docs
+- 2026-07-05 — Reviewed transfer destination creation
 - 2026-07-06 — Skimmed solders transaction signing paths
 - 2026-07-07 — Documented the metadata PDA seeds
 - 2026-07-08 — Skimmed solders transaction signing paths
