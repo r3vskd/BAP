@@ -220,3 +220,4 @@ Day-to-day notes on the BAP token work.
 - 2026-07-02 — Documented the metadata PDA seeds
 - 2026-07-03 — Wrote up mint lifecycle edge cases
 - 2026-07-04 — Annotation pass over backend helpers
+- 2026-07-05 — Annotation pass over backend helpers
