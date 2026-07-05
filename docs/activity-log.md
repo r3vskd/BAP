@@ -1333,6 +1333,7 @@ Day-to-day notes on the BAP token work.
 - 2026-07-05 — Cleaned up duplicated pubkey parsing
 - 2026-07-05 — Wrote up mint lifecycle edge cases
 - 2026-07-05 — Wrote examples for the burn command
+- 2026-07-05 — Reviewed wallet keypair loading paths
 - 2026-07-06 — Skimmed solders transaction signing paths
 - 2026-07-07 — Documented the metadata PDA seeds
 - 2026-07-08 — Skimmed solders transaction signing paths
