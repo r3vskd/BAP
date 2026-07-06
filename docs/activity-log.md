@@ -1338,6 +1338,7 @@ Day-to-day notes on the BAP token work.
 - 2026-07-05 — Checked decimals rounding on transfers
 - 2026-07-05 — Traced metadata PDA derivation again
 - 2026-07-05 — Outlined the metadata update instruction
+- 2026-07-05 — Compared devnet and mainnet commitment levels
 - 2026-07-06 — Skimmed solders transaction signing paths
 - 2026-07-07 — Documented the metadata PDA seeds
 - 2026-07-08 — Skimmed solders transaction signing paths
