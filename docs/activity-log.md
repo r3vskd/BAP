@@ -1343,6 +1343,7 @@ Day-to-day notes on the BAP token work.
 - 2026-07-05 — Trimmed duplicated CLI argument handling
 - 2026-07-05 — Checked error messages for missing keypair
 - 2026-07-06 — Skimmed solders transaction signing paths
+- 2026-07-06 — Compared Token Program instruction sizes
 - 2026-07-07 — Documented the metadata PDA seeds
 - 2026-07-08 — Skimmed solders transaction signing paths
 - 2026-07-09 — Tidied up local devnet setup steps
