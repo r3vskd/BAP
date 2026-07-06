@@ -1346,6 +1346,7 @@ Day-to-day notes on the BAP token work.
 - 2026-07-06 — Compared Token Program instruction sizes
 - 2026-07-06 — Sketched the token account creation flow
 - 2026-07-06 — Noted authority signer requirements
+- 2026-07-06 — Notes on transaction confirmation flow
 - 2026-07-07 — Documented the metadata PDA seeds
 - 2026-07-08 — Skimmed solders transaction signing paths
 - 2026-07-09 — Tidied up local devnet setup steps
