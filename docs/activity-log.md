@@ -1340,6 +1340,7 @@ Day-to-day notes on the BAP token work.
 - 2026-07-05 — Outlined the metadata update instruction
 - 2026-07-05 — Compared devnet and mainnet commitment levels
 - 2026-07-05 — Noted authority signer requirements
+- 2026-07-05 — Trimmed duplicated CLI argument handling
 - 2026-07-06 — Skimmed solders transaction signing paths
 - 2026-07-07 — Documented the metadata PDA seeds
 - 2026-07-08 — Skimmed solders transaction signing paths
