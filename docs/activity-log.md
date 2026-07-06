@@ -1352,6 +1352,7 @@ Day-to-day notes on the BAP token work.
 - 2026-07-06 — Checked the airdrop workflow docs
 - 2026-07-06 — Looked at circulating supply math
 - 2026-07-06 — Notes on mainnet cluster differences
+- 2026-07-06 — Wrote up mint lifecycle edge cases
 - 2026-07-07 — Documented the metadata PDA seeds
 - 2026-07-08 — Skimmed solders transaction signing paths
 - 2026-07-09 — Tidied up local devnet setup steps
