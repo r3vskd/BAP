@@ -1357,6 +1357,7 @@ Day-to-day notes on the BAP token work.
 - 2026-07-06 — Checked devnet RPC failover behaviour
 - 2026-07-06 — Traced an associated token address case
 - 2026-07-06 — Read through spl-token instruction builders
+- 2026-07-06 — Cross-checked decimals handling in mint_to
 - 2026-07-07 — Documented the metadata PDA seeds
 - 2026-07-08 — Skimmed solders transaction signing paths
 - 2026-07-09 — Tidied up local devnet setup steps
