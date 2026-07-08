@@ -1361,6 +1361,7 @@ Day-to-day notes on the BAP token work.
 - 2026-07-06 — Traced metadata PDA derivation again
 - 2026-07-06 — Rearranged helper ordering in backend
 - 2026-07-07 — Documented the metadata PDA seeds
+- 2026-07-07 — Sketched the token account creation flow
 - 2026-07-08 — Skimmed solders transaction signing paths
 - 2026-07-09 — Tidied up local devnet setup steps
 - 2026-07-10 — Clarified freeze authority revoke ordering
