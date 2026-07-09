@@ -1376,6 +1376,7 @@ Day-to-day notes on the BAP token work.
 - 2026-07-08 — Wrote examples for the burn command
 - 2026-07-08 — Wrote up mint lifecycle edge cases
 - 2026-07-08 — Notes on mainnet cluster differences
+- 2026-07-08 — Followed the freeze authority remove path
 - 2026-07-09 — Tidied up local devnet setup steps
 - 2026-07-10 — Clarified freeze authority revoke ordering
 - 2026-07-11 — Annotation pass over backend helpers
