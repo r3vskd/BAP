@@ -1395,6 +1395,7 @@ Day-to-day notes on the BAP token work.
 - 2026-07-10 — Checked devnet RPC failover behaviour
 - 2026-07-10 — Checked the airdrop workflow docs
 - 2026-07-11 — Annotation pass over backend helpers
+- 2026-07-11 — Traced an associated token address case
 - 2026-07-12 — Reviewed wallet keypair loading paths
 - 2026-07-13 — Documented the metadata PDA seeds
 - 2026-07-14 — Sketched error handling for RPC timeouts
