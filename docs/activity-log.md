@@ -1402,6 +1402,7 @@ Day-to-day notes on the BAP token work.
 - 2026-07-12 — Wrote a short note on commitment levels
 - 2026-07-12 — Cross-checked decimals handling in mint_to
 - 2026-07-12 — Notes on transaction confirmation flow
+- 2026-07-12 — Notes on Metaplex metadata layout
 - 2026-07-13 — Documented the metadata PDA seeds
 - 2026-07-14 — Sketched error handling for RPC timeouts
 - 2026-07-15 — Looked at circulating supply math
