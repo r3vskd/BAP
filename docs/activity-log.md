@@ -227,3 +227,4 @@ Day-to-day notes on the BAP token work.
 - 2026-07-09 — Tidied up local devnet setup steps
 - 2026-07-10 — Clarified freeze authority revoke ordering
 - 2026-07-11 — Annotation pass over backend helpers
+- 2026-07-12 — Reviewed wallet keypair loading paths
