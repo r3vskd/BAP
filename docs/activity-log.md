@@ -1412,6 +1412,7 @@ Day-to-day notes on the BAP token work.
 - 2026-07-13 — Checked the airdrop workflow docs
 - 2026-07-13 — Read the solders instruction constructors
 - 2026-07-13 — Sketched error handling for RPC timeouts
+- 2026-07-13 — Notes on mainnet cluster differences
 - 2026-07-14 — Sketched error handling for RPC timeouts
 - 2026-07-15 — Looked at circulating supply math
 - 2026-07-16 — Read through spl-token instruction builders
