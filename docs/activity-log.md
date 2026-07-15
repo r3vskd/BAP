@@ -1424,6 +1424,7 @@ Day-to-day notes on the BAP token work.
 - 2026-07-14 — Compared devnet and mainnet commitment levels
 - 2026-07-14 — Tidied up local devnet setup steps
 - 2026-07-14 — Traced an associated token address case
+- 2026-07-14 — Read the solders instruction constructors
 - 2026-07-15 — Looked at circulating supply math
 - 2026-07-16 — Read through spl-token instruction builders
 - 2026-07-17 — Annotation pass over backend helpers
