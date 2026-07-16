@@ -1431,6 +1431,7 @@ Day-to-day notes on the BAP token work.
 - 2026-07-16 — Checked error messages for missing keypair
 - 2026-07-16 — Wrote examples for the burn command
 - 2026-07-16 — Notes on mainnet cluster differences
+- 2026-07-16 — Reread the mint account layout offsets
 - 2026-07-17 — Annotation pass over backend helpers
 - 2026-07-18 — Read through spl-token instruction builders
 - 2026-07-19 — Thought about burn flow invariants
