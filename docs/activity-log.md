@@ -1442,6 +1442,7 @@ Day-to-day notes on the BAP token work.
 - 2026-07-16 — Followed the freeze authority remove path
 - 2026-07-16 — Cross-checked decimals handling in mint_to
 - 2026-07-16 — Rearranged helper ordering in backend
+- 2026-07-16 — Sketched error handling for RPC timeouts
 - 2026-07-17 — Annotation pass over backend helpers
 - 2026-07-18 — Read through spl-token instruction builders
 - 2026-07-19 — Thought about burn flow invariants
