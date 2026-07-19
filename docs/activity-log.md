@@ -233,3 +233,4 @@ Day-to-day notes on the BAP token work.
 - 2026-07-15 — Looked at circulating supply math
 - 2026-07-16 — Read through spl-token instruction builders
 - 2026-07-17 — Annotation pass over backend helpers
+- 2026-07-18 — Read through spl-token instruction builders
