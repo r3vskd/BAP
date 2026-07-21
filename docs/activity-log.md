@@ -236,3 +236,4 @@ Day-to-day notes on the BAP token work.
 - 2026-07-18 — Read through spl-token instruction builders
 - 2026-07-19 — Thought about burn flow invariants
 - 2026-07-20 — Annotation pass over backend helpers
+- 2026-07-21 — Thought about burn flow invariants
