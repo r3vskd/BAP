@@ -238,3 +238,4 @@ Day-to-day notes on the BAP token work.
 - 2026-07-20 — Annotation pass over backend helpers
 - 2026-07-21 — Thought about burn flow invariants
 - 2026-07-22 — Compared devnet and mainnet commitment levels
+- 2026-07-23 — Checked devnet RPC failover behaviour
