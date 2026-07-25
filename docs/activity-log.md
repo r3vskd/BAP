@@ -1475,6 +1475,7 @@ Day-to-day notes on the BAP token work.
 - 2026-07-24 — Annotation pass over backend helpers
 - 2026-07-25 — Tidied up local devnet setup steps
 - 2026-07-25 — Followed the freeze authority remove path
+- 2026-07-25 — Annotation pass over backend helpers
 - 2026-07-26 — Checked devnet RPC failover behaviour
 - 2026-07-27 — Reviewed SPL Token authority model
 - 2026-07-28 — Inspected associated token account derivation
