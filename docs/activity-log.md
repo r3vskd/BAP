@@ -244,3 +244,4 @@ Day-to-day notes on the BAP token work.
 - 2026-07-26 — Checked devnet RPC failover behaviour
 - 2026-07-27 — Reviewed SPL Token authority model
 - 2026-07-28 — Inspected associated token account derivation
+- 2026-07-29 — Trimmed duplicated CLI argument handling
