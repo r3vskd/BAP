@@ -1485,6 +1485,7 @@ Day-to-day notes on the BAP token work.
 - 2026-07-28 — Compared devnet and mainnet commitment levels
 - 2026-07-28 — Looked at priority fee settings
 - 2026-07-28 — Read through spl-token instruction builders
+- 2026-07-28 — Annotation pass over backend helpers
 - 2026-07-29 — Trimmed duplicated CLI argument handling
 - 2026-07-30 — Cross-checked decimals handling in mint_to
 - 2026-07-31 — Drafted notes on compute budget instructions
