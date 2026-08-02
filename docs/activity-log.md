@@ -248,3 +248,4 @@ Day-to-day notes on the BAP token work.
 - 2026-07-30 — Cross-checked decimals handling in mint_to
 - 2026-07-31 — Drafted notes on compute budget instructions
 - 2026-08-01 — Sketched error handling for RPC timeouts
+- 2026-08-02 — Inspected associated token account derivation
