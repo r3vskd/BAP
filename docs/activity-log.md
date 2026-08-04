@@ -1500,6 +1500,7 @@ Day-to-day notes on the BAP token work.
 - 2026-08-03 — Notes on Metaplex metadata layout
 - 2026-08-03 — Clarified freeze authority revoke ordering
 - 2026-08-04 — Tidied up local devnet setup steps
+- 2026-08-04 — Checked rent exemption math for mints
 - 2026-08-05 — Sketched error handling for RPC timeouts
 - 2026-08-06 — Notes on Metaplex metadata layout
 - 2026-08-07 — Notes on Metaplex metadata layout
