@@ -1512,6 +1512,7 @@ Day-to-day notes on the BAP token work.
 - 2026-08-07 — Read through spl-token instruction builders
 - 2026-08-08 — Notes on transaction confirmation flow
 - 2026-08-08 — Traced metadata PDA derivation again
+- 2026-08-08 — Drafted notes on compute budget instructions
 - 2026-08-09 — Trimmed duplicated CLI argument handling
 - 2026-08-10 — Annotation pass over backend helpers
 - 2026-08-11 — Trimmed duplicated CLI argument handling
