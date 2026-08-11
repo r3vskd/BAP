@@ -1525,6 +1525,7 @@ Day-to-day notes on the BAP token work.
 - 2026-08-11 — Clarified freeze authority revoke ordering
 - 2026-08-11 — Reviewed transfer destination creation
 - 2026-08-11 — Sketched the token account creation flow
+- 2026-08-11 — Checked error messages for missing keypair
 - 2026-08-12 — Trimmed duplicated CLI argument handling
 - 2026-08-13 — Notes on transaction confirmation flow
 - 2026-08-14 — Looked at circulating supply math
