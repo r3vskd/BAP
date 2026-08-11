@@ -1534,6 +1534,7 @@ Day-to-day notes on the BAP token work.
 - 2026-08-11 — Reviewed SPL Token authority model
 - 2026-08-11 — Notes on transaction confirmation flow
 - 2026-08-11 — Annotation pass over backend helpers
+- 2026-08-11 — Reread the mint account layout offsets
 - 2026-08-12 — Trimmed duplicated CLI argument handling
 - 2026-08-13 — Notes on transaction confirmation flow
 - 2026-08-14 — Looked at circulating supply math
