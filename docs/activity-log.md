@@ -1530,6 +1530,7 @@ Day-to-day notes on the BAP token work.
 - 2026-08-11 — Refined the CLI help text
 - 2026-08-11 — Thought about burn flow invariants
 - 2026-08-11 — Documented the metadata PDA seeds
+- 2026-08-11 — Traced metadata PDA derivation again
 - 2026-08-12 — Trimmed duplicated CLI argument handling
 - 2026-08-13 — Notes on transaction confirmation flow
 - 2026-08-14 — Looked at circulating supply math
