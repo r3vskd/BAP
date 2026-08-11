@@ -1518,6 +1518,7 @@ Day-to-day notes on the BAP token work.
 - 2026-08-08 — Cleaned up duplicated pubkey parsing
 - 2026-08-09 — Trimmed duplicated CLI argument handling
 - 2026-08-10 — Annotation pass over backend helpers
+- 2026-08-10 — Read the solders instruction constructors
 - 2026-08-11 — Trimmed duplicated CLI argument handling
 - 2026-08-12 — Trimmed duplicated CLI argument handling
 - 2026-08-13 — Notes on transaction confirmation flow
