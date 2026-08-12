@@ -1540,6 +1540,7 @@ Day-to-day notes on the BAP token work.
 - 2026-08-11 — Noted RPC rate limit behaviour on devnet
 - 2026-08-11 — Notes on mainnet cluster differences
 - 2026-08-11 — Checked devnet RPC failover behaviour
+- 2026-08-11 — Inspected associated token account derivation
 - 2026-08-12 — Trimmed duplicated CLI argument handling
 - 2026-08-13 — Notes on transaction confirmation flow
 - 2026-08-14 — Looked at circulating supply math
