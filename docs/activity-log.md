@@ -1543,6 +1543,7 @@ Day-to-day notes on the BAP token work.
 - 2026-08-11 — Inspected associated token account derivation
 - 2026-08-11 — Checked decimals rounding on transfers
 - 2026-08-11 — Looked at priority fee settings
+- 2026-08-11 — Traced an associated token address case
 - 2026-08-12 — Trimmed duplicated CLI argument handling
 - 2026-08-13 — Notes on transaction confirmation flow
 - 2026-08-14 — Looked at circulating supply math
