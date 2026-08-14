@@ -1548,6 +1548,7 @@ Day-to-day notes on the BAP token work.
 - 2026-08-13 — Notes on transaction confirmation flow
 - 2026-08-13 — Tidied up local devnet setup steps
 - 2026-08-13 — Noted authority signer requirements
+- 2026-08-13 — Read through spl-token instruction builders
 - 2026-08-14 — Looked at circulating supply math
 - 2026-08-15 — Notes on Metaplex metadata layout
 - 2026-08-16 — Checked devnet RPC failover behaviour
