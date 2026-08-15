@@ -261,3 +261,4 @@ Day-to-day notes on the BAP token work.
 - 2026-08-12 — Trimmed duplicated CLI argument handling
 - 2026-08-13 — Notes on transaction confirmation flow
 - 2026-08-14 — Looked at circulating supply math
+- 2026-08-15 — Notes on Metaplex metadata layout
