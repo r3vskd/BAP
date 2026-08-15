@@ -1551,6 +1551,7 @@ Day-to-day notes on the BAP token work.
 - 2026-08-13 — Read through spl-token instruction builders
 - 2026-08-14 — Looked at circulating supply math
 - 2026-08-15 — Notes on Metaplex metadata layout
+- 2026-08-15 — Wrote a short note on commitment levels
 - 2026-08-16 — Checked devnet RPC failover behaviour
 - 2026-08-17 — Looked at circulating supply math
 - 2026-08-18 — Compared devnet and mainnet commitment levels
