@@ -1559,6 +1559,7 @@ Day-to-day notes on the BAP token work.
 - 2026-08-16 — Checked devnet RPC failover behaviour
 - 2026-08-16 — Tidied up local devnet setup steps
 - 2026-08-16 — Noted RPC rate limit behaviour on devnet
+- 2026-08-16 — Looked at priority fee settings
 - 2026-08-17 — Looked at circulating supply math
 - 2026-08-18 — Compared devnet and mainnet commitment levels
 - 2026-08-19 — Inspected associated token account derivation
