@@ -1575,6 +1575,7 @@ Day-to-day notes on the BAP token work.
 - 2026-08-19 — Cleaned up duplicated pubkey parsing
 - 2026-08-19 — Notes on transaction confirmation flow
 - 2026-08-19 — Outlined the metadata update instruction
+- 2026-08-19 — Sketched error handling for RPC timeouts
 - 2026-08-20 — Notes on Metaplex metadata layout
 - 2026-08-21 — Documented the metadata PDA seeds
 - 2026-08-22 — Trimmed duplicated CLI argument handling
