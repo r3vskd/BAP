@@ -1581,6 +1581,7 @@ Day-to-day notes on the BAP token work.
 - 2026-08-19 — Clarified freeze authority revoke ordering
 - 2026-08-19 — Traced metadata PDA derivation again
 - 2026-08-19 — Verified supply accounting after burn
+- 2026-08-19 — Checked decimals rounding on transfers
 - 2026-08-20 — Notes on Metaplex metadata layout
 - 2026-08-21 — Documented the metadata PDA seeds
 - 2026-08-22 — Trimmed duplicated CLI argument handling
