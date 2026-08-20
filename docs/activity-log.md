@@ -1590,6 +1590,7 @@ Day-to-day notes on the BAP token work.
 - 2026-08-20 — Refined the CLI help text
 - 2026-08-20 — Reread the mint account layout offsets
 - 2026-08-20 — Wrote examples for the burn command
+- 2026-08-20 — Drafted notes on compute budget instructions
 - 2026-08-21 — Documented the metadata PDA seeds
 - 2026-08-22 — Trimmed duplicated CLI argument handling
 - 2026-08-23 — Documented the metadata PDA seeds
