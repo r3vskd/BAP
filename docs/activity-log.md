@@ -1596,6 +1596,7 @@ Day-to-day notes on the BAP token work.
 - 2026-08-20 — Trimmed duplicated CLI argument handling
 - 2026-08-20 — Cleaned up duplicated pubkey parsing
 - 2026-08-20 — Checked the airdrop workflow docs
+- 2026-08-20 — Wrote up mint lifecycle edge cases
 - 2026-08-21 — Documented the metadata PDA seeds
 - 2026-08-22 — Trimmed duplicated CLI argument handling
 - 2026-08-23 — Documented the metadata PDA seeds
