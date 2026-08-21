@@ -1616,6 +1616,7 @@ Day-to-day notes on the BAP token work.
 - 2026-08-21 — Traced metadata PDA derivation again
 - 2026-08-21 — Noted RPC rate limit behaviour on devnet
 - 2026-08-21 — Wrote examples for the burn command
+- 2026-08-21 — Checked error messages for missing keypair
 - 2026-08-22 — Trimmed duplicated CLI argument handling
 - 2026-08-23 — Documented the metadata PDA seeds
 - 2026-08-24 — Cross-checked decimals handling in mint_to
