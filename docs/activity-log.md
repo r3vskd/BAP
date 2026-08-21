@@ -267,3 +267,4 @@ Day-to-day notes on the BAP token work.
 - 2026-08-18 — Compared devnet and mainnet commitment levels
 - 2026-08-19 — Inspected associated token account derivation
 - 2026-08-20 — Notes on Metaplex metadata layout
+- 2026-08-21 — Documented the metadata PDA seeds
