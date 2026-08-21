@@ -1600,6 +1600,7 @@ Day-to-day notes on the BAP token work.
 - 2026-08-20 — Thought about burn flow invariants
 - 2026-08-20 — Notes on transaction confirmation flow
 - 2026-08-20 — Cross-checked decimals handling in mint_to
+- 2026-08-20 — Looked at circulating supply math
 - 2026-08-21 — Documented the metadata PDA seeds
 - 2026-08-22 — Trimmed duplicated CLI argument handling
 - 2026-08-23 — Documented the metadata PDA seeds
