@@ -1607,6 +1607,7 @@ Day-to-day notes on the BAP token work.
 - 2026-08-20 — Reviewed SPL Token authority model
 - 2026-08-20 — Followed the freeze authority remove path
 - 2026-08-21 — Documented the metadata PDA seeds
+- 2026-08-21 — Noted authority signer requirements
 - 2026-08-22 — Trimmed duplicated CLI argument handling
 - 2026-08-23 — Documented the metadata PDA seeds
 - 2026-08-24 — Cross-checked decimals handling in mint_to
