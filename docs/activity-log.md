@@ -1604,6 +1604,7 @@ Day-to-day notes on the BAP token work.
 - 2026-08-20 — Skimmed solders transaction signing paths
 - 2026-08-20 — Looked at priority fee settings
 - 2026-08-20 — Clarified freeze authority revoke ordering
+- 2026-08-20 — Reviewed SPL Token authority model
 - 2026-08-21 — Documented the metadata PDA seeds
 - 2026-08-22 — Trimmed duplicated CLI argument handling
 - 2026-08-23 — Documented the metadata PDA seeds
