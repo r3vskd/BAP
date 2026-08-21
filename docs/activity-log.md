@@ -1612,6 +1612,7 @@ Day-to-day notes on the BAP token work.
 - 2026-08-21 — Drafted notes on compute budget instructions
 - 2026-08-21 — Compared Token Program instruction sizes
 - 2026-08-21 — Notes on Metaplex metadata layout
+- 2026-08-21 — Verified supply accounting after burn
 - 2026-08-22 — Trimmed duplicated CLI argument handling
 - 2026-08-23 — Documented the metadata PDA seeds
 - 2026-08-24 — Cross-checked decimals handling in mint_to
