@@ -271,3 +271,4 @@ Day-to-day notes on the BAP token work.
 - 2026-08-22 — Trimmed duplicated CLI argument handling
 - 2026-08-23 — Documented the metadata PDA seeds
 - 2026-08-24 — Cross-checked decimals handling in mint_to
+- 2026-08-25 — Documented the metadata PDA seeds
