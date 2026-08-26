@@ -1630,6 +1630,7 @@ Day-to-day notes on the BAP token work.
 - 2026-08-25 — Sketched the token account creation flow
 - 2026-08-26 — Documented the metadata PDA seeds
 - 2026-08-26 — Reviewed SPL Token authority model
+- 2026-08-26 — Checked rent exemption math for mints
 - 2026-08-27 — Checked devnet RPC failover behaviour
 - 2026-08-28 — Checked devnet RPC failover behaviour
 - 2026-08-29 — Thought about burn flow invariants
