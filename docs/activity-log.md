@@ -1627,6 +1627,7 @@ Day-to-day notes on the BAP token work.
 - 2026-08-25 — Documented the metadata PDA seeds
 - 2026-08-25 — Refined the CLI help text
 - 2026-08-25 — Looked at circulating supply math
+- 2026-08-25 — Sketched the token account creation flow
 - 2026-08-26 — Documented the metadata PDA seeds
 - 2026-08-27 — Checked devnet RPC failover behaviour
 - 2026-08-28 — Checked devnet RPC failover behaviour
