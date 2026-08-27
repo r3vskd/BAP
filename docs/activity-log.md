@@ -1644,6 +1644,7 @@ Day-to-day notes on the BAP token work.
 - 2026-08-27 — Annotation pass over backend helpers
 - 2026-08-27 — Followed the freeze authority remove path
 - 2026-08-27 — Clarified freeze authority revoke ordering
+- 2026-08-27 — Reviewed wallet keypair loading paths
 - 2026-08-28 — Checked devnet RPC failover behaviour
 - 2026-08-29 — Thought about burn flow invariants
 - 2026-08-30 — Sketched error handling for RPC timeouts
