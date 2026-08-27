@@ -1647,6 +1647,7 @@ Day-to-day notes on the BAP token work.
 - 2026-08-27 — Reviewed wallet keypair loading paths
 - 2026-08-27 — Tidied up local devnet setup steps
 - 2026-08-27 — Wrote examples for the burn command
+- 2026-08-27 — Inspected associated token account derivation
 - 2026-08-28 — Checked devnet RPC failover behaviour
 - 2026-08-29 — Thought about burn flow invariants
 - 2026-08-30 — Sketched error handling for RPC timeouts
