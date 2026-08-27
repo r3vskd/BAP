@@ -1633,6 +1633,7 @@ Day-to-day notes on the BAP token work.
 - 2026-08-26 — Checked rent exemption math for mints
 - 2026-08-26 — Notes on mainnet cluster differences
 - 2026-08-26 — Reread the mint account layout offsets
+- 2026-08-26 — Reviewed wallet keypair loading paths
 - 2026-08-27 — Checked devnet RPC failover behaviour
 - 2026-08-28 — Checked devnet RPC failover behaviour
 - 2026-08-29 — Thought about burn flow invariants
