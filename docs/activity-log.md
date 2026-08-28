@@ -1655,6 +1655,7 @@ Day-to-day notes on the BAP token work.
 - 2026-08-27 — Drafted notes on compute budget instructions
 - 2026-08-27 — Verified supply accounting after burn
 - 2026-08-27 — Sketched error handling for RPC timeouts
+- 2026-08-27 — Looked at priority fee settings
 - 2026-08-28 — Checked devnet RPC failover behaviour
 - 2026-08-29 — Thought about burn flow invariants
 - 2026-08-30 — Sketched error handling for RPC timeouts
