@@ -1665,6 +1665,7 @@ Day-to-day notes on the BAP token work.
 - 2026-08-29 — Clarified freeze authority revoke ordering
 - 2026-08-29 — Looked at priority fee settings
 - 2026-08-29 — Drafted notes on compute budget instructions
+- 2026-08-29 — Compared Token Program instruction sizes
 - 2026-08-30 — Sketched error handling for RPC timeouts
 - 2026-08-31 — Clarified freeze authority revoke ordering
 - 2026-09-01 — Looked at circulating supply math
