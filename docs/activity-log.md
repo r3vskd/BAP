@@ -1672,6 +1672,7 @@ Day-to-day notes on the BAP token work.
 - 2026-09-01 — Looked at circulating supply math
 - 2026-09-01 — Noted authority signer requirements
 - 2026-09-01 — Wrote a short note on commitment levels
+- 2026-09-01 — Checked devnet RPC failover behaviour
 - 2026-09-02 — Sketched error handling for RPC timeouts
 - 2026-09-03 — Reviewed SPL Token authority model
 - 2026-09-04 — Documented the metadata PDA seeds
