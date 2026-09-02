@@ -1686,6 +1686,7 @@ Day-to-day notes on the BAP token work.
 - 2026-09-01 — Tidied up local devnet setup steps
 - 2026-09-02 — Sketched error handling for RPC timeouts
 - 2026-09-02 — Compared Token Program instruction sizes
+- 2026-09-02 — Cleaned up duplicated pubkey parsing
 - 2026-09-03 — Reviewed SPL Token authority model
 - 2026-09-04 — Documented the metadata PDA seeds
 - 2026-09-05 — Sketched error handling for RPC timeouts
