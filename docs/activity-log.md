@@ -1680,6 +1680,7 @@ Day-to-day notes on the BAP token work.
 - 2026-09-01 — Reviewed wallet keypair loading paths
 - 2026-09-01 — Reviewed SPL Token authority model
 - 2026-09-01 — Read the solders instruction constructors
+- 2026-09-01 — Reviewed transfer destination creation
 - 2026-09-02 — Sketched error handling for RPC timeouts
 - 2026-09-03 — Reviewed SPL Token authority model
 - 2026-09-04 — Documented the metadata PDA seeds
