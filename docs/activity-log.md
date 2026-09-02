@@ -278,3 +278,4 @@ Day-to-day notes on the BAP token work.
 - 2026-08-29 — Thought about burn flow invariants
 - 2026-08-30 — Sketched error handling for RPC timeouts
 - 2026-08-31 — Clarified freeze authority revoke ordering
+- 2026-09-01 — Looked at circulating supply math
