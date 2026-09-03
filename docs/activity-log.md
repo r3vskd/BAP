@@ -1689,6 +1689,7 @@ Day-to-day notes on the BAP token work.
 - 2026-09-02 — Cleaned up duplicated pubkey parsing
 - 2026-09-02 — Checked devnet RPC failover behaviour
 - 2026-09-02 — Traced an associated token address case
+- 2026-09-02 — Followed the freeze authority remove path
 - 2026-09-03 — Reviewed SPL Token authority model
 - 2026-09-04 — Documented the metadata PDA seeds
 - 2026-09-05 — Sketched error handling for RPC timeouts
