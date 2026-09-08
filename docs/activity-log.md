@@ -284,3 +284,4 @@ Day-to-day notes on the BAP token work.
 - 2026-09-04 — Documented the metadata PDA seeds
 - 2026-09-05 — Sketched error handling for RPC timeouts
 - 2026-09-06 — Documented the metadata PDA seeds
+- 2026-09-07 — Annotation pass over backend helpers
