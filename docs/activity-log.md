@@ -1710,6 +1710,7 @@ Day-to-day notes on the BAP token work.
 - 2026-09-11 — Trimmed duplicated CLI argument handling
 - 2026-09-11 — Checked rent exemption math for mints
 - 2026-09-11 — Followed the freeze authority remove path
+- 2026-09-11 — Reviewed confirmation retry logic
 - 2026-09-12 — Annotation pass over backend helpers
 - 2026-09-13 — Drafted notes on compute budget instructions
 - 2026-09-14 — Reviewed SPL Token authority model
