@@ -1714,6 +1714,7 @@ Day-to-day notes on the BAP token work.
 - 2026-09-11 — Compared Token Program instruction sizes
 - 2026-09-12 — Annotation pass over backend helpers
 - 2026-09-13 — Drafted notes on compute budget instructions
+- 2026-09-13 — Reviewed wallet keypair loading paths
 - 2026-09-14 — Reviewed SPL Token authority model
 - 2026-09-15 — Sketched error handling for RPC timeouts
 - 2026-09-16 — Annotation pass over backend helpers
