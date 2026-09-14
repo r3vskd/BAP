@@ -1718,6 +1718,7 @@ Day-to-day notes on the BAP token work.
 - 2026-09-13 — Reviewed transfer destination creation
 - 2026-09-13 — Reread the mint account layout offsets
 - 2026-09-13 — Thought about burn flow invariants
+- 2026-09-13 — Outlined the metadata update instruction
 - 2026-09-14 — Reviewed SPL Token authority model
 - 2026-09-15 — Sketched error handling for RPC timeouts
 - 2026-09-16 — Annotation pass over backend helpers
