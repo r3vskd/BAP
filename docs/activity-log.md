@@ -1724,6 +1724,7 @@ Day-to-day notes on the BAP token work.
 - 2026-09-15 — Sketched error handling for RPC timeouts
 - 2026-09-15 — Traced an associated token address case
 - 2026-09-15 — Refined the CLI help text
+- 2026-09-15 — Inspected associated token account derivation
 - 2026-09-16 — Annotation pass over backend helpers
 - 2026-09-17 — Trimmed duplicated CLI argument handling
 - 2026-09-18 — Cross-checked decimals handling in mint_to
