@@ -292,3 +292,4 @@ Day-to-day notes on the BAP token work.
 - 2026-09-12 — Annotation pass over backend helpers
 - 2026-09-13 — Drafted notes on compute budget instructions
 - 2026-09-14 — Reviewed SPL Token authority model
+- 2026-09-15 — Sketched error handling for RPC timeouts
