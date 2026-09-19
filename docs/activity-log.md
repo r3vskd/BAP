@@ -1734,6 +1734,7 @@ Day-to-day notes on the BAP token work.
 - 2026-09-18 — Noted RPC rate limit behaviour on devnet
 - 2026-09-18 — Reread the mint account layout offsets
 - 2026-09-18 — Inspected associated token account derivation
+- 2026-09-18 — Skimmed solders transaction signing paths
 - 2026-09-19 — Looked at circulating supply math
 - 2026-09-20 — Reviewed SPL Token authority model
 - 2026-09-21 — Sketched error handling for RPC timeouts
