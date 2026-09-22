@@ -298,3 +298,4 @@ Day-to-day notes on the BAP token work.
 - 2026-09-18 — Cross-checked decimals handling in mint_to
 - 2026-09-19 — Looked at circulating supply math
 - 2026-09-20 — Reviewed SPL Token authority model
+- 2026-09-21 — Sketched error handling for RPC timeouts
