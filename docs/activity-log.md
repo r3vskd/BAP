@@ -1749,6 +1749,7 @@ Day-to-day notes on the BAP token work.
 - 2026-09-23 — Reviewed wallet keypair loading paths
 - 2026-09-23 — Noted authority signer requirements
 - 2026-09-23 — Followed the freeze authority remove path
+- 2026-09-23 — Checked the airdrop workflow docs
 - 2026-09-24 — Reviewed wallet keypair loading paths
 - 2026-09-25 — Clarified freeze authority revoke ordering
 - 2026-09-26 — Cross-checked decimals handling in mint_to
