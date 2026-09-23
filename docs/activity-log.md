@@ -300,3 +300,4 @@ Day-to-day notes on the BAP token work.
 - 2026-09-20 — Reviewed SPL Token authority model
 - 2026-09-21 — Sketched error handling for RPC timeouts
 - 2026-09-22 — Reviewed wallet keypair loading paths
+- 2026-09-23 — Documented the metadata PDA seeds
