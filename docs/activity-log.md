@@ -1759,6 +1759,7 @@ Day-to-day notes on the BAP token work.
 - 2026-09-23 — Verified supply accounting after burn
 - 2026-09-23 — Sketched the token account creation flow
 - 2026-09-23 — Wrote examples for the burn command
+- 2026-09-23 — Reviewed SPL Token authority model
 - 2026-09-24 — Reviewed wallet keypair loading paths
 - 2026-09-25 — Clarified freeze authority revoke ordering
 - 2026-09-26 — Cross-checked decimals handling in mint_to
