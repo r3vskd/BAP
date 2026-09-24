@@ -1764,6 +1764,7 @@ Day-to-day notes on the BAP token work.
 - 2026-09-24 — Reviewed wallet keypair loading paths
 - 2026-09-24 — Trimmed duplicated CLI argument handling
 - 2026-09-24 — Traced an associated token address case
+- 2026-09-24 — Rearranged helper ordering in backend
 - 2026-09-25 — Clarified freeze authority revoke ordering
 - 2026-09-26 — Cross-checked decimals handling in mint_to
 - 2026-09-27 — Reviewed SPL Token authority model
