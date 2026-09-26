@@ -1773,6 +1773,7 @@ Day-to-day notes on the BAP token work.
 - 2026-09-25 — Traced metadata PDA derivation again
 - 2026-09-25 — Checked rent exemption math for mints
 - 2026-09-26 — Cross-checked decimals handling in mint_to
+- 2026-09-26 — Refined the CLI help text
 - 2026-09-27 — Reviewed SPL Token authority model
 - 2026-09-28 — Cross-checked decimals handling in mint_to
 - 2026-09-29 — Drafted notes on compute budget instructions
