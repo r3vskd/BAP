@@ -1771,6 +1771,7 @@ Day-to-day notes on the BAP token work.
 - 2026-09-25 — Documented the metadata PDA seeds
 - 2026-09-25 — Tidied up local devnet setup steps
 - 2026-09-25 — Traced metadata PDA derivation again
+- 2026-09-25 — Checked rent exemption math for mints
 - 2026-09-26 — Cross-checked decimals handling in mint_to
 - 2026-09-27 — Reviewed SPL Token authority model
 - 2026-09-28 — Cross-checked decimals handling in mint_to
