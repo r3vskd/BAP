@@ -1781,6 +1781,7 @@ Day-to-day notes on the BAP token work.
 - 2026-09-27 — Notes on Metaplex metadata layout
 - 2026-09-27 — Checked the airdrop workflow docs
 - 2026-09-27 — Verified supply accounting after burn
+- 2026-09-27 — Traced metadata PDA derivation again
 - 2026-09-28 — Cross-checked decimals handling in mint_to
 - 2026-09-29 — Drafted notes on compute budget instructions
 - 2026-09-30 — Checked devnet RPC failover behaviour
