@@ -1793,6 +1793,7 @@ Day-to-day notes on the BAP token work.
 - 2026-09-27 — Checked error messages for missing keypair
 - 2026-09-27 — Skimmed solders transaction signing paths
 - 2026-09-28 — Cross-checked decimals handling in mint_to
+- 2026-09-28 — Checked decimals rounding on transfers
 - 2026-09-29 — Drafted notes on compute budget instructions
 - 2026-09-30 — Checked devnet RPC failover behaviour
 - 2026-10-01 — Looked at circulating supply math
