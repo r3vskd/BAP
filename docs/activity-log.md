@@ -1799,6 +1799,7 @@ Day-to-day notes on the BAP token work.
 - 2026-09-28 — Outlined the metadata update instruction
 - 2026-09-29 — Drafted notes on compute budget instructions
 - 2026-09-29 — Wrote up mint lifecycle edge cases
+- 2026-09-29 — Refined the CLI help text
 - 2026-09-30 — Checked devnet RPC failover behaviour
 - 2026-10-01 — Looked at circulating supply math
 - 2026-10-02 — Trimmed duplicated CLI argument handling
