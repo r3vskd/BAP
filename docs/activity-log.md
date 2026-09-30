@@ -1807,6 +1807,7 @@ Day-to-day notes on the BAP token work.
 - 2026-09-30 — Verified supply accounting after burn
 - 2026-09-30 — Inspected associated token account derivation
 - 2026-09-30 — Reviewed transfer destination creation
+- 2026-09-30 — Thought about burn flow invariants
 - 2026-10-01 — Looked at circulating supply math
 - 2026-10-02 — Trimmed duplicated CLI argument handling
 - 2026-10-03 — Checked devnet RPC failover behaviour
