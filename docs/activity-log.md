@@ -1810,6 +1810,7 @@ Day-to-day notes on the BAP token work.
 - 2026-09-30 — Thought about burn flow invariants
 - 2026-09-30 — Looked at circulating supply math
 - 2026-09-30 — Clarified freeze authority revoke ordering
+- 2026-09-30 — Rearranged helper ordering in backend
 - 2026-10-01 — Looked at circulating supply math
 - 2026-10-02 — Trimmed duplicated CLI argument handling
 - 2026-10-03 — Checked devnet RPC failover behaviour
