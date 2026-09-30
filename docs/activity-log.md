@@ -307,3 +307,4 @@ Day-to-day notes on the BAP token work.
 - 2026-09-27 — Reviewed SPL Token authority model
 - 2026-09-28 — Cross-checked decimals handling in mint_to
 - 2026-09-29 — Drafted notes on compute budget instructions
+- 2026-09-30 — Checked devnet RPC failover behaviour
