@@ -1802,6 +1802,7 @@ Day-to-day notes on the BAP token work.
 - 2026-09-29 — Refined the CLI help text
 - 2026-09-30 — Checked devnet RPC failover behaviour
 - 2026-09-30 — Noted RPC rate limit behaviour on devnet
+- 2026-09-30 — Traced metadata PDA derivation again
 - 2026-10-01 — Looked at circulating supply math
 - 2026-10-02 — Trimmed duplicated CLI argument handling
 - 2026-10-03 — Checked devnet RPC failover behaviour
