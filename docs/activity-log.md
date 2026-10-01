@@ -1821,6 +1821,7 @@ Day-to-day notes on the BAP token work.
 - 2026-09-30 — Looked at priority fee settings
 - 2026-09-30 — Compared Token Program instruction sizes
 - 2026-09-30 — Noted authority signer requirements
+- 2026-09-30 — Read the solders instruction constructors
 - 2026-10-01 — Looked at circulating supply math
 - 2026-10-02 — Trimmed duplicated CLI argument handling
 - 2026-10-03 — Checked devnet RPC failover behaviour
