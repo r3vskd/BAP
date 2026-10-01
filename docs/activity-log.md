@@ -1818,6 +1818,7 @@ Day-to-day notes on the BAP token work.
 - 2026-09-30 — Read through spl-token instruction builders
 - 2026-09-30 — Trimmed duplicated CLI argument handling
 - 2026-09-30 — Checked rent exemption math for mints
+- 2026-09-30 — Looked at priority fee settings
 - 2026-10-01 — Looked at circulating supply math
 - 2026-10-02 — Trimmed duplicated CLI argument handling
 - 2026-10-03 — Checked devnet RPC failover behaviour
