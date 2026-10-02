@@ -1828,6 +1828,7 @@ Day-to-day notes on the BAP token work.
 - 2026-10-01 — Notes on transaction confirmation flow
 - 2026-10-01 — Cross-checked decimals handling in mint_to
 - 2026-10-01 — Sketched the token account creation flow
+- 2026-10-01 — Checked devnet RPC failover behaviour
 - 2026-10-02 — Trimmed duplicated CLI argument handling
 - 2026-10-03 — Checked devnet RPC failover behaviour
 - 2026-10-04 — Reviewed wallet keypair loading paths
