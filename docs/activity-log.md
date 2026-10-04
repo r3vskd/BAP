@@ -1833,6 +1833,7 @@ Day-to-day notes on the BAP token work.
 - 2026-10-03 — Checked devnet RPC failover behaviour
 - 2026-10-04 — Reviewed wallet keypair loading paths
 - 2026-10-04 — Annotation pass over backend helpers
+- 2026-10-04 — Skimmed solders transaction signing paths
 - 2026-10-05 — Cross-checked decimals handling in mint_to
 - 2026-10-06 — Notes on transaction confirmation flow
 - 2026-10-07 — Inspected associated token account derivation
