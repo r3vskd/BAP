@@ -311,3 +311,4 @@ Day-to-day notes on the BAP token work.
 - 2026-10-01 — Looked at circulating supply math
 - 2026-10-02 — Trimmed duplicated CLI argument handling
 - 2026-10-03 — Checked devnet RPC failover behaviour
+- 2026-10-04 — Reviewed wallet keypair loading paths
