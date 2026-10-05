@@ -312,3 +312,4 @@ Day-to-day notes on the BAP token work.
 - 2026-10-02 — Trimmed duplicated CLI argument handling
 - 2026-10-03 — Checked devnet RPC failover behaviour
 - 2026-10-04 — Reviewed wallet keypair loading paths
+- 2026-10-05 — Cross-checked decimals handling in mint_to
