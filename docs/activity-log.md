@@ -1846,6 +1846,7 @@ Day-to-day notes on the BAP token work.
 - 2026-10-07 — Notes on Metaplex metadata layout
 - 2026-10-07 — Tidied up local devnet setup steps
 - 2026-10-07 — Thought about burn flow invariants
+- 2026-10-07 — Reviewed SPL Token authority model
 - 2026-10-08 — Notes on Metaplex metadata layout
 - 2026-10-09 — Clarified freeze authority revoke ordering
 - 2026-10-10 — Reviewed wallet keypair loading paths
