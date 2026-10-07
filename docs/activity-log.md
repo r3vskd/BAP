@@ -314,3 +314,4 @@ Day-to-day notes on the BAP token work.
 - 2026-10-04 — Reviewed wallet keypair loading paths
 - 2026-10-05 — Cross-checked decimals handling in mint_to
 - 2026-10-06 — Notes on transaction confirmation flow
+- 2026-10-07 — Inspected associated token account derivation
