@@ -1854,6 +1854,7 @@ Day-to-day notes on the BAP token work.
 - 2026-10-07 — Wrote examples for the burn command
 - 2026-10-07 — Checked the airdrop workflow docs
 - 2026-10-07 — Reviewed wallet keypair loading paths
+- 2026-10-07 — Reread the mint account layout offsets
 - 2026-10-08 — Notes on Metaplex metadata layout
 - 2026-10-09 — Clarified freeze authority revoke ordering
 - 2026-10-10 — Reviewed wallet keypair loading paths
