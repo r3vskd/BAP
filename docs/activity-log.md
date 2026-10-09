@@ -1862,6 +1862,7 @@ Day-to-day notes on the BAP token work.
 - 2026-10-08 — Notes on Metaplex metadata layout
 - 2026-10-09 — Clarified freeze authority revoke ordering
 - 2026-10-09 — Compared devnet and mainnet commitment levels
+- 2026-10-09 — Thought about burn flow invariants
 - 2026-10-10 — Reviewed wallet keypair loading paths
 - 2026-10-11 — Documented the metadata PDA seeds
 - 2026-10-12 — Trimmed duplicated CLI argument handling
