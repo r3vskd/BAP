@@ -317,3 +317,4 @@ Day-to-day notes on the BAP token work.
 - 2026-10-07 — Inspected associated token account derivation
 - 2026-10-08 — Notes on Metaplex metadata layout
 - 2026-10-09 — Clarified freeze authority revoke ordering
+- 2026-10-10 — Reviewed wallet keypair loading paths
