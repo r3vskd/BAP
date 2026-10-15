@@ -322,3 +322,4 @@ Day-to-day notes on the BAP token work.
 - 2026-10-12 — Trimmed duplicated CLI argument handling
 - 2026-10-13 — Compared devnet and mainnet commitment levels
 - 2026-10-14 — Annotation pass over backend helpers
+- 2026-10-15 — Notes on transaction confirmation flow
