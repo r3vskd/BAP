@@ -325,3 +325,4 @@ Day-to-day notes on the BAP token work.
 - 2026-10-15 — Notes on transaction confirmation flow
 - 2026-10-16 — Drafted notes on compute budget instructions
 - 2026-10-17 — Compared devnet and mainnet commitment levels
+- 2026-10-18 — Wrote up mint lifecycle edge cases
