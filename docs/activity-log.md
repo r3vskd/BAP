@@ -1897,6 +1897,7 @@ Day-to-day notes on the BAP token work.
 - 2026-10-18 — Wrote up mint lifecycle edge cases
 - 2026-10-19 — Clarified freeze authority revoke ordering
 - 2026-10-19 — Traced an associated token address case
+- 2026-10-19 — Tidied up local devnet setup steps
 - 2026-10-20 — Thought about burn flow invariants
 - 2026-10-21 — Thought about burn flow invariants
 - 2026-10-22 — Tidied up local devnet setup steps
