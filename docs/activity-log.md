@@ -1905,6 +1905,7 @@ Day-to-day notes on the BAP token work.
 - 2026-10-19 — Followed the freeze authority remove path
 - 2026-10-19 — Annotation pass over backend helpers
 - 2026-10-19 — Skimmed solders transaction signing paths
+- 2026-10-19 — Reviewed wallet keypair loading paths
 - 2026-10-20 — Thought about burn flow invariants
 - 2026-10-21 — Thought about burn flow invariants
 - 2026-10-22 — Tidied up local devnet setup steps
