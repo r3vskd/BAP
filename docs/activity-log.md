@@ -327,3 +327,4 @@ Day-to-day notes on the BAP token work.
 - 2026-10-17 — Compared devnet and mainnet commitment levels
 - 2026-10-18 — Wrote up mint lifecycle edge cases
 - 2026-10-19 — Clarified freeze authority revoke ordering
+- 2026-10-20 — Thought about burn flow invariants
