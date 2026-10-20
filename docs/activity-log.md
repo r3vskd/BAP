@@ -1920,6 +1920,7 @@ Day-to-day notes on the BAP token work.
 - 2026-10-20 — Rearranged helper ordering in backend
 - 2026-10-20 — Trimmed duplicated CLI argument handling
 - 2026-10-20 — Noted authority signer requirements
+- 2026-10-20 — Followed the freeze authority remove path
 - 2026-10-21 — Thought about burn flow invariants
 - 2026-10-22 — Tidied up local devnet setup steps
 - 2026-10-23 — Read through spl-token instruction builders
