@@ -1912,6 +1912,7 @@ Day-to-day notes on the BAP token work.
 - 2026-10-19 — Checked devnet RPC failover behaviour
 - 2026-10-19 — Notes on Metaplex metadata layout
 - 2026-10-20 — Thought about burn flow invariants
+- 2026-10-20 — Reread the mint account layout offsets
 - 2026-10-21 — Thought about burn flow invariants
 - 2026-10-22 — Tidied up local devnet setup steps
 - 2026-10-23 — Read through spl-token instruction builders
