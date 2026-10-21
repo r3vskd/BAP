@@ -1926,6 +1926,7 @@ Day-to-day notes on the BAP token work.
 - 2026-10-20 — Refined the CLI help text
 - 2026-10-20 — Checked devnet RPC failover behaviour
 - 2026-10-20 — Reviewed SPL Token authority model
+- 2026-10-20 — Inspected associated token account derivation
 - 2026-10-21 — Thought about burn flow invariants
 - 2026-10-22 — Tidied up local devnet setup steps
 - 2026-10-23 — Read through spl-token instruction builders
