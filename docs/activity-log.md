@@ -1937,6 +1937,7 @@ Day-to-day notes on the BAP token work.
 - 2026-10-22 — Inspected associated token account derivation
 - 2026-10-22 — Wrote examples for the burn command
 - 2026-10-22 — Followed the freeze authority remove path
+- 2026-10-22 — Thought about burn flow invariants
 - 2026-10-23 — Read through spl-token instruction builders
 - 2026-10-24 — Skimmed solders transaction signing paths
 - 2026-10-25 — Notes on Metaplex metadata layout
