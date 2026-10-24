@@ -1943,6 +1943,7 @@ Day-to-day notes on the BAP token work.
 - 2026-10-23 — Traced metadata PDA derivation again
 - 2026-10-23 — Documented the metadata PDA seeds
 - 2026-10-24 — Skimmed solders transaction signing paths
+- 2026-10-24 — Trimmed duplicated CLI argument handling
 - 2026-10-25 — Notes on Metaplex metadata layout
 - 2026-10-26 — Reviewed wallet keypair loading paths
 - 2026-10-27 — Thought about burn flow invariants
