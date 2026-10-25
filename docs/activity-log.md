@@ -331,3 +331,4 @@ Day-to-day notes on the BAP token work.
 - 2026-10-21 — Thought about burn flow invariants
 - 2026-10-22 — Tidied up local devnet setup steps
 - 2026-10-23 — Read through spl-token instruction builders
+- 2026-10-24 — Skimmed solders transaction signing paths
