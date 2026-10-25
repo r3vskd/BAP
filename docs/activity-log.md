@@ -1946,6 +1946,7 @@ Day-to-day notes on the BAP token work.
 - 2026-10-24 — Trimmed duplicated CLI argument handling
 - 2026-10-24 — Notes on transaction confirmation flow
 - 2026-10-24 — Clarified freeze authority revoke ordering
+- 2026-10-24 — Wrote examples for the burn command
 - 2026-10-25 — Notes on Metaplex metadata layout
 - 2026-10-26 — Reviewed wallet keypair loading paths
 - 2026-10-27 — Thought about burn flow invariants
