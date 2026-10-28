@@ -1959,6 +1959,7 @@ Day-to-day notes on the BAP token work.
 - 2026-10-28 — Followed the freeze authority remove path
 - 2026-10-28 — Wrote examples for the burn command
 - 2026-10-28 — Checked devnet RPC failover behaviour
+- 2026-10-28 — Trimmed duplicated CLI argument handling
 - 2026-10-29 — Notes on transaction confirmation flow
 - 2026-10-30 — Inspected associated token account derivation
 - 2026-10-31 — Reviewed wallet keypair loading paths
