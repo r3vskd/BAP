@@ -1953,6 +1953,7 @@ Day-to-day notes on the BAP token work.
 - 2026-10-27 — Thought about burn flow invariants
 - 2026-10-28 — Tidied up local devnet setup steps
 - 2026-10-28 — Annotation pass over backend helpers
+- 2026-10-28 — Noted RPC rate limit behaviour on devnet
 - 2026-10-29 — Notes on transaction confirmation flow
 - 2026-10-30 — Inspected associated token account derivation
 - 2026-10-31 — Reviewed wallet keypair loading paths
