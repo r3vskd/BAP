@@ -336,3 +336,4 @@ Day-to-day notes on the BAP token work.
 - 2026-10-26 — Reviewed wallet keypair loading paths
 - 2026-10-27 — Thought about burn flow invariants
 - 2026-10-28 — Tidied up local devnet setup steps
+- 2026-10-29 — Notes on transaction confirmation flow
