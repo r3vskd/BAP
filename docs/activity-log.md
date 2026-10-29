@@ -1965,6 +1965,7 @@ Day-to-day notes on the BAP token work.
 - 2026-10-28 — Inspected associated token account derivation
 - 2026-10-28 — Skimmed solders transaction signing paths
 - 2026-10-29 — Notes on transaction confirmation flow
+- 2026-10-29 — Trimmed duplicated CLI argument handling
 - 2026-10-30 — Inspected associated token account derivation
 - 2026-10-31 — Reviewed wallet keypair loading paths
 - 2026-11-01 — Notes on Metaplex metadata layout
