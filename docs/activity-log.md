@@ -343,3 +343,4 @@ Day-to-day notes on the BAP token work.
 - 2026-11-02 — Notes on transaction confirmation flow
 - 2026-11-03 — Drafted notes on compute budget instructions
 - 2026-11-04 — Notes on Metaplex metadata layout
+- 2026-11-05 — Reviewed SPL Token authority model
