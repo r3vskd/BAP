@@ -1989,6 +1989,7 @@ Day-to-day notes on the BAP token work.
 - 2026-11-05 — Inspected associated token account derivation
 - 2026-11-05 — Verified supply accounting after burn
 - 2026-11-05 — Checked rent exemption math for mints
+- 2026-11-05 — Sketched error handling for RPC timeouts
 - 2026-11-06 — Reviewed wallet keypair loading paths
 - 2026-11-07 — Documented the metadata PDA seeds
 - 2026-11-08 — Wrote up mint lifecycle edge cases
