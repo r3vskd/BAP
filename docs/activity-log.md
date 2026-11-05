@@ -1984,6 +1984,7 @@ Day-to-day notes on the BAP token work.
 - 2026-11-05 — Checked the airdrop workflow docs
 - 2026-11-05 — Drafted notes on compute budget instructions
 - 2026-11-05 — Reviewed confirmation retry logic
+- 2026-11-05 — Thought about burn flow invariants
 - 2026-11-06 — Reviewed wallet keypair loading paths
 - 2026-11-07 — Documented the metadata PDA seeds
 - 2026-11-08 — Wrote up mint lifecycle edge cases
