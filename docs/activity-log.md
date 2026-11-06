@@ -2007,6 +2007,7 @@ Day-to-day notes on the BAP token work.
 - 2026-11-06 — Trimmed duplicated CLI argument handling
 - 2026-11-06 — Noted authority signer requirements
 - 2026-11-06 — Skimmed solders transaction signing paths
+- 2026-11-06 — Compared Token Program instruction sizes
 - 2026-11-07 — Documented the metadata PDA seeds
 - 2026-11-08 — Wrote up mint lifecycle edge cases
 - 2026-11-09 — Trimmed duplicated CLI argument handling
