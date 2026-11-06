@@ -1997,6 +1997,7 @@ Day-to-day notes on the BAP token work.
 - 2026-11-05 — Annotation pass over backend helpers
 - 2026-11-05 — Outlined the metadata update instruction
 - 2026-11-05 — Wrote a short note on commitment levels
+- 2026-11-05 — Checked decimals rounding on transfers
 - 2026-11-06 — Reviewed wallet keypair loading paths
 - 2026-11-07 — Documented the metadata PDA seeds
 - 2026-11-08 — Wrote up mint lifecycle edge cases
