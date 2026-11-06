@@ -2001,6 +2001,7 @@ Day-to-day notes on the BAP token work.
 - 2026-11-05 — Looked at circulating supply math
 - 2026-11-05 — Noted authority signer requirements
 - 2026-11-05 — Read the solders instruction constructors
+- 2026-11-05 — Traced metadata PDA derivation again
 - 2026-11-06 — Reviewed wallet keypair loading paths
 - 2026-11-07 — Documented the metadata PDA seeds
 - 2026-11-08 — Wrote up mint lifecycle edge cases
