@@ -2010,6 +2010,7 @@ Day-to-day notes on the BAP token work.
 - 2026-11-06 — Compared Token Program instruction sizes
 - 2026-11-06 — Checked the airdrop workflow docs
 - 2026-11-06 — Checked devnet RPC failover behaviour
+- 2026-11-06 — Sketched the token account creation flow
 - 2026-11-07 — Documented the metadata PDA seeds
 - 2026-11-08 — Wrote up mint lifecycle edge cases
 - 2026-11-09 — Trimmed duplicated CLI argument handling
