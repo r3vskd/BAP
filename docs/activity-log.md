@@ -345,3 +345,4 @@ Day-to-day notes on the BAP token work.
 - 2026-11-04 — Notes on Metaplex metadata layout
 - 2026-11-05 — Reviewed SPL Token authority model
 - 2026-11-06 — Reviewed wallet keypair loading paths
+- 2026-11-07 — Documented the metadata PDA seeds
