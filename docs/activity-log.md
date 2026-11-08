@@ -2020,6 +2020,7 @@ Day-to-day notes on the BAP token work.
 - 2026-11-07 — Compared Token Program instruction sizes
 - 2026-11-07 — Reviewed confirmation retry logic
 - 2026-11-07 — Traced metadata PDA derivation again
+- 2026-11-07 — Checked rent exemption math for mints
 - 2026-11-08 — Wrote up mint lifecycle edge cases
 - 2026-11-09 — Trimmed duplicated CLI argument handling
 - 2026-11-10 — Reviewed SPL Token authority model
