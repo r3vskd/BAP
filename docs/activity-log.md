@@ -2028,6 +2028,7 @@ Day-to-day notes on the BAP token work.
 - 2026-11-08 — Notes on mainnet cluster differences
 - 2026-11-08 — Looked at priority fee settings
 - 2026-11-09 — Trimmed duplicated CLI argument handling
+- 2026-11-09 — Annotation pass over backend helpers
 - 2026-11-10 — Reviewed SPL Token authority model
 - 2026-11-11 — Thought about burn flow invariants
 - 2026-11-12 — Notes on transaction confirmation flow
