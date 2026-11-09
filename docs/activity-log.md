@@ -2045,6 +2045,7 @@ Day-to-day notes on the BAP token work.
 - 2026-11-09 — Verified supply accounting after burn
 - 2026-11-09 — Noted authority signer requirements
 - 2026-11-09 — Read through spl-token instruction builders
+- 2026-11-09 — Compared Token Program instruction sizes
 - 2026-11-10 — Reviewed SPL Token authority model
 - 2026-11-11 — Thought about burn flow invariants
 - 2026-11-12 — Notes on transaction confirmation flow
