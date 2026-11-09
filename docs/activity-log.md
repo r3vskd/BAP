@@ -2031,6 +2031,7 @@ Day-to-day notes on the BAP token work.
 - 2026-11-09 — Annotation pass over backend helpers
 - 2026-11-09 — Wrote examples for the burn command
 - 2026-11-09 — Cleaned up duplicated pubkey parsing
+- 2026-11-09 — Outlined the metadata update instruction
 - 2026-11-10 — Reviewed SPL Token authority model
 - 2026-11-11 — Thought about burn flow invariants
 - 2026-11-12 — Notes on transaction confirmation flow
