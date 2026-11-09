@@ -2038,6 +2038,7 @@ Day-to-day notes on the BAP token work.
 - 2026-11-09 — Reviewed SPL Token authority model
 - 2026-11-09 — Read the solders instruction constructors
 - 2026-11-09 — Thought about burn flow invariants
+- 2026-11-09 — Noted RPC rate limit behaviour on devnet
 - 2026-11-10 — Reviewed SPL Token authority model
 - 2026-11-11 — Thought about burn flow invariants
 - 2026-11-12 — Notes on transaction confirmation flow
