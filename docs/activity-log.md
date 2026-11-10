@@ -2050,6 +2050,7 @@ Day-to-day notes on the BAP token work.
 - 2026-11-09 — Wrote a short note on commitment levels
 - 2026-11-09 — Notes on transaction confirmation flow
 - 2026-11-09 — Checked devnet RPC failover behaviour
+- 2026-11-09 — Reviewed transfer destination creation
 - 2026-11-10 — Reviewed SPL Token authority model
 - 2026-11-11 — Thought about burn flow invariants
 - 2026-11-12 — Notes on transaction confirmation flow
