@@ -2068,6 +2068,7 @@ Day-to-day notes on the BAP token work.
 - 2026-11-11 — Rearranged helper ordering in backend
 - 2026-11-11 — Checked devnet RPC failover behaviour
 - 2026-11-11 — Clarified freeze authority revoke ordering
+- 2026-11-11 — Reviewed transfer destination creation
 - 2026-11-12 — Notes on transaction confirmation flow
 - 2026-11-13 — Inspected associated token account derivation
 - 2026-11-14 — Cross-checked decimals handling in mint_to
