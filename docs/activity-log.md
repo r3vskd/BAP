@@ -2063,6 +2063,7 @@ Day-to-day notes on the BAP token work.
 - 2026-11-11 — Cross-checked decimals handling in mint_to
 - 2026-11-11 — Reviewed SPL Token authority model
 - 2026-11-11 — Looked at priority fee settings
+- 2026-11-11 — Tidied up local devnet setup steps
 - 2026-11-12 — Notes on transaction confirmation flow
 - 2026-11-13 — Inspected associated token account derivation
 - 2026-11-14 — Cross-checked decimals handling in mint_to
