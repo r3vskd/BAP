@@ -2073,6 +2073,7 @@ Day-to-day notes on the BAP token work.
 - 2026-11-11 — Wrote up mint lifecycle edge cases
 - 2026-11-11 — Sketched the token account creation flow
 - 2026-11-11 — Compared devnet and mainnet commitment levels
+- 2026-11-11 — Reviewed wallet keypair loading paths
 - 2026-11-12 — Notes on transaction confirmation flow
 - 2026-11-13 — Inspected associated token account derivation
 - 2026-11-14 — Cross-checked decimals handling in mint_to
