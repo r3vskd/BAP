@@ -2083,6 +2083,7 @@ Day-to-day notes on the BAP token work.
 - 2026-11-13 — Reviewed confirmation retry logic
 - 2026-11-13 — Reread the mint account layout offsets
 - 2026-11-13 — Skimmed solders transaction signing paths
+- 2026-11-13 — Verified supply accounting after burn
 - 2026-11-14 — Cross-checked decimals handling in mint_to
 - 2026-11-15 — Checked devnet RPC failover behaviour
 - 2026-11-16 — Drafted notes on compute budget instructions
