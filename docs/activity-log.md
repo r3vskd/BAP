@@ -350,3 +350,4 @@ Day-to-day notes on the BAP token work.
 - 2026-11-09 — Trimmed duplicated CLI argument handling
 - 2026-11-10 — Reviewed SPL Token authority model
 - 2026-11-11 — Thought about burn flow invariants
+- 2026-11-12 — Notes on transaction confirmation flow
