@@ -2094,6 +2094,7 @@ Day-to-day notes on the BAP token work.
 - 2026-11-16 — Clarified freeze authority revoke ordering
 - 2026-11-16 — Sketched the token account creation flow
 - 2026-11-16 — Notes on mainnet cluster differences
+- 2026-11-16 — Notes on Metaplex metadata layout
 - 2026-11-17 — Skimmed solders transaction signing paths
 - 2026-11-18 — Looked at circulating supply math
 - 2026-11-19 — Compared devnet and mainnet commitment levels
