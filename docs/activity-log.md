@@ -2090,6 +2090,7 @@ Day-to-day notes on the BAP token work.
 - 2026-11-15 — Checked devnet RPC failover behaviour
 - 2026-11-16 — Drafted notes on compute budget instructions
 - 2026-11-16 — Checked error messages for missing keypair
+- 2026-11-16 — Followed the freeze authority remove path
 - 2026-11-17 — Skimmed solders transaction signing paths
 - 2026-11-18 — Looked at circulating supply math
 - 2026-11-19 — Compared devnet and mainnet commitment levels
