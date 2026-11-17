@@ -355,3 +355,4 @@ Day-to-day notes on the BAP token work.
 - 2026-11-14 — Cross-checked decimals handling in mint_to
 - 2026-11-15 — Checked devnet RPC failover behaviour
 - 2026-11-16 — Drafted notes on compute budget instructions
+- 2026-11-17 — Skimmed solders transaction signing paths
