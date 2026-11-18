@@ -2115,6 +2115,7 @@ Day-to-day notes on the BAP token work.
 - 2026-11-18 — Noted RPC rate limit behaviour on devnet
 - 2026-11-18 — Rearranged helper ordering in backend
 - 2026-11-18 — Compared Token Program instruction sizes
+- 2026-11-18 — Reviewed confirmation retry logic
 - 2026-11-19 — Compared devnet and mainnet commitment levels
 - 2026-11-20 — Read through spl-token instruction builders
 - 2026-11-21 — Thought about burn flow invariants
