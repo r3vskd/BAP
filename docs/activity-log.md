@@ -2103,6 +2103,7 @@ Day-to-day notes on the BAP token work.
 - 2026-11-17 — Wrote examples for the burn command
 - 2026-11-17 — Reviewed SPL Token authority model
 - 2026-11-18 — Looked at circulating supply math
+- 2026-11-18 — Noted authority signer requirements
 - 2026-11-19 — Compared devnet and mainnet commitment levels
 - 2026-11-20 — Read through spl-token instruction builders
 - 2026-11-21 — Thought about burn flow invariants
