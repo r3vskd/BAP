@@ -2105,6 +2105,7 @@ Day-to-day notes on the BAP token work.
 - 2026-11-18 — Looked at circulating supply math
 - 2026-11-18 — Noted authority signer requirements
 - 2026-11-18 — Skimmed solders transaction signing paths
+- 2026-11-18 — Outlined the metadata update instruction
 - 2026-11-19 — Compared devnet and mainnet commitment levels
 - 2026-11-20 — Read through spl-token instruction builders
 - 2026-11-21 — Thought about burn flow invariants
