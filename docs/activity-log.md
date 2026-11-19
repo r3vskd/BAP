@@ -2125,6 +2125,7 @@ Day-to-day notes on the BAP token work.
 - 2026-11-18 — Read the solders instruction constructors
 - 2026-11-18 — Checked devnet RPC failover behaviour
 - 2026-11-19 — Compared devnet and mainnet commitment levels
+- 2026-11-19 — Notes on Metaplex metadata layout
 - 2026-11-20 — Read through spl-token instruction builders
 - 2026-11-21 — Thought about burn flow invariants
 - 2026-11-22 — Drafted notes on compute budget instructions
