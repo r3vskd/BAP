@@ -2143,6 +2143,7 @@ Day-to-day notes on the BAP token work.
 - 2026-11-24 — Looked at priority fee settings
 - 2026-11-24 — Reviewed transfer destination creation
 - 2026-11-24 — Followed the freeze authority remove path
+- 2026-11-24 — Wrote examples for the burn command
 - 2026-11-25 — Skimmed solders transaction signing paths
 - 2026-11-26 — Read through spl-token instruction builders
 - 2026-11-27 — Annotation pass over backend helpers
