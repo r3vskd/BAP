@@ -2133,6 +2133,7 @@ Day-to-day notes on the BAP token work.
 - 2026-11-22 — Annotation pass over backend helpers
 - 2026-11-23 — Checked devnet RPC failover behaviour
 - 2026-11-24 — Cross-checked decimals handling in mint_to
+- 2026-11-24 — Read through spl-token instruction builders
 - 2026-11-25 — Skimmed solders transaction signing paths
 - 2026-11-26 — Read through spl-token instruction builders
 - 2026-11-27 — Annotation pass over backend helpers
