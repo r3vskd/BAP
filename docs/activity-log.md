@@ -2141,6 +2141,7 @@ Day-to-day notes on the BAP token work.
 - 2026-11-24 — Inspected associated token account derivation
 - 2026-11-24 — Refined the CLI help text
 - 2026-11-24 — Looked at priority fee settings
+- 2026-11-24 — Reviewed transfer destination creation
 - 2026-11-25 — Skimmed solders transaction signing paths
 - 2026-11-26 — Read through spl-token instruction builders
 - 2026-11-27 — Annotation pass over backend helpers
