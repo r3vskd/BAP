@@ -2147,6 +2147,7 @@ Day-to-day notes on the BAP token work.
 - 2026-11-24 — Wrote a short note on commitment levels
 - 2026-11-24 — Sketched the token account creation flow
 - 2026-11-24 — Notes on transaction confirmation flow
+- 2026-11-24 — Notes on Metaplex metadata layout
 - 2026-11-25 — Skimmed solders transaction signing paths
 - 2026-11-26 — Read through spl-token instruction builders
 - 2026-11-27 — Annotation pass over backend helpers
