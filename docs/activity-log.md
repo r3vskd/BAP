@@ -362,3 +362,4 @@ Day-to-day notes on the BAP token work.
 - 2026-11-21 — Thought about burn flow invariants
 - 2026-11-22 — Drafted notes on compute budget instructions
 - 2026-11-23 — Checked devnet RPC failover behaviour
+- 2026-11-24 — Cross-checked decimals handling in mint_to
