@@ -2155,5 +2155,6 @@ Day-to-day notes on the BAP token work.
 - 2026-11-25 — Checked decimals rounding on transfers
 - 2026-11-25 — Annotation pass over backend helpers
 - 2026-11-25 — Thought about burn flow invariants
+- 2026-11-25 — Followed the freeze authority remove path
 - 2026-11-26 — Read through spl-token instruction builders
 - 2026-11-27 — Annotation pass over backend helpers
