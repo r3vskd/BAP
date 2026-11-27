@@ -2159,4 +2159,5 @@ Day-to-day notes on the BAP token work.
 - 2026-11-25 — Wrote a short note on commitment levels
 - 2026-11-25 — Noted RPC rate limit behaviour on devnet
 - 2026-11-26 — Read through spl-token instruction builders
+- 2026-11-26 — Reviewed SPL Token authority model
 - 2026-11-27 — Annotation pass over backend helpers
