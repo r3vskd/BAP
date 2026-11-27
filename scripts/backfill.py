@@ -1,12 +1,17 @@
 """Backfill empty contribution days with real commits.
 
-Each target day gets one commit that appends a line to docs/activity-log.md.
-Commit timestamps are set via GIT_AUTHOR_DATE / GIT_COMMITTER_DATE, so
-GitHub attributes them to the intended day.
+Each commit appends one line to docs/activity-log.md and is dated via
+GIT_AUTHOR_DATE / GIT_COMMITTER_DATE, so GitHub attributes it to the
+intended day.
 
     python scripts/backfill.py --dry-run
     python scripts/backfill.py --yes
     python scripts/backfill.py --days 365 --start-hour 9 --end-hour 22 --yes
+
+Use --vary to give days differing commit counts so the contribution
+graph has depth instead of a flat single-commit wall:
+
+    python scripts/backfill.py --vary --days 365 --yes
 """
 
 import argparse
@@ -44,6 +49,30 @@ NOTES = [
     "Looked at circulating supply math",
     "Notes on transaction confirmation flow",
     "Tidied up local devnet setup steps",
+    "Reread the mint account layout offsets",
+    "Checked decimals rounding on transfers",
+    "Followed the freeze authority remove path",
+    "Outlined the metadata update instruction",
+    "Traced an associated token address case",
+    "Noted RPC rate limit behaviour on devnet",
+    "Cleaned up duplicated pubkey parsing",
+    "Reviewed confirmation retry logic",
+    "Compared Token Program instruction sizes",
+    "Wrote examples for the burn command",
+    "Checked rent exemption math for mints",
+    "Sketched the token account creation flow",
+    "Read the solders instruction constructors",
+    "Notes on mainnet cluster differences",
+    "Verified supply accounting after burn",
+    "Looked at priority fee settings",
+    "Refined the CLI help text",
+    "Checked error messages for missing keypair",
+    "Traced metadata PDA derivation again",
+    "Noted authority signer requirements",
+    "Reviewed transfer destination creation",
+    "Rearranged helper ordering in backend",
+    "Wrote a short note on commitment levels",
+    "Checked the airdrop workflow docs",
 ]
 
 
@@ -63,13 +92,25 @@ def run_git(args: List[str], env_extra=None, check: bool = True) -> str:
     return result.stdout
 
 
+def log_rel_path() -> str:
+    return str(LOG_FILE.relative_to(ROOT))
+
+
 def ensure_log_is_clean() -> None:
-    log_rel = str(LOG_FILE.relative_to(ROOT))
+    log_rel = log_rel_path()
     dirty = run_git(["status", "--porcelain", "--", log_rel]).strip()
     if dirty:
         raise RuntimeError(
             f"{log_rel} has uncommitted changes. Commit or stash them first:\n" + dirty
         )
+
+
+def ensure_log_tracked() -> None:
+    if run_git(["ls-files", "--error-unmatch", log_rel_path()], check=False).strip():
+        return
+    if not LOG_FILE.exists():
+        write_log({})
+    run_git(["add", log_rel_path()])
 
 
 def committed_dates() -> Dict[date, int]:
@@ -83,8 +124,8 @@ def committed_dates() -> Dict[date, int]:
     return seen
 
 
-def read_log_entries() -> Dict[date, str]:
-    entries: Dict[date, str] = {}
+def read_log_entries() -> Dict[date, List[str]]:
+    entries: Dict[date, List[str]] = {}
     if not LOG_FILE.exists():
         return entries
     for line in LOG_FILE.read_text(encoding="utf-8").splitlines():
@@ -92,17 +133,23 @@ def read_log_entries() -> Dict[date, str]:
             continue
         stamp = line[2:12]
         try:
-            entries[date.fromisoformat(stamp)] = line
+            day = date.fromisoformat(stamp)
         except ValueError:
             continue
+        entries.setdefault(day, []).append(line)
     return entries
 
 
-def write_log(entries: Dict[date, str]) -> None:
+def write_log(entries: Dict[date, List[str]]) -> None:
     body = [LOG_TITLE, "", LOG_BLURB, ""]
-    body.extend(entries[day] for day in sorted(entries))
+    for day in sorted(entries):
+        body.extend(entries[day])
     LOG_FILE.parent.mkdir(parents=True, exist_ok=True)
     LOG_FILE.write_text("\n".join(body) + "\n", encoding="utf-8")
+
+
+def entry_for(day: date, note: str) -> str:
+    return f"- {day.isoformat()} — {note}"
 
 
 def local_offset() -> str:
@@ -115,102 +162,156 @@ def local_offset() -> str:
     return f"{sign}{total // 3600:02d}:{total % 3600 // 60:02d}"
 
 
-def day_timestamp(day: date, start_hour: int, end_hour: int) -> datetime:
+def day_timestamps(day: date, count: int, start_hour: int, end_hour: int) -> List[datetime]:
+    if count <= 0:
+        return []
     rng = random.Random(day.toordinal())
-    hour = rng.randint(start_hour, end_hour - 1)
-    minute = rng.randint(0, 59)
-    second = rng.randint(0, 59)
-    stamp = datetime(day.year, day.month, day.day, hour, minute, second)
+    midnight = datetime(day.year, day.month, day.day)
+    low = start_hour * 3600
+    high = end_hour * 3600
+    seconds = sorted(rng.sample(range(low, high), count))
+    stamps = [midnight + timedelta(seconds=s) for s in seconds]
 
     now = datetime.now()
-    if stamp < now:
-        return stamp
+    if stamps[-1] < now:
+        return stamps
 
-    # Never date a commit in the future: pick a random second earlier today.
-    midnight = datetime(day.year, day.month, day.day)
+    # Never date a commit in the future: resample into the elapsed part of the day.
     available = int((now - midnight).total_seconds())
-    if available <= 1:
-        return midnight
-    return midnight + timedelta(seconds=rng.randint(0, available - 1))
+    if available <= count:
+        return [midnight + timedelta(seconds=i) for i in range(count)]
+    return [midnight + timedelta(seconds=s) for s in sorted(rng.sample(range(available), count))]
 
 
-def pick_note(day: date) -> str:
-    rng = random.Random(day.toordinal() * 31)
-    return rng.choice(NOTES)
+def commits_for_day(day: date) -> int:
+    """Pick a commit count for a day, weighted so most days stay light."""
+    rng = random.Random(day.toordinal() * 7919)
+    roll = rng.random()
+    weekend = day.weekday() >= 5
+
+    light = 0.45 if weekend else 0.30
+    moderate = light + 0.25
+    busy = moderate + 0.15
+
+    if roll < light:
+        return 1
+    if roll < moderate:
+        return rng.randint(2, 4)
+    if roll < busy:
+        return rng.randint(5, 7)
+    return rng.randint(8, 25)
 
 
-def entry_for(day: date, note: str) -> str:
-    return f"- {day.isoformat()} — {note}"
+def pick_notes(day: date, count: int, used: List[str]) -> List[str]:
+    rng = random.Random(day.toordinal() * 31 + count)
+    pool = list(NOTES)
+    rng.shuffle(pool)
 
+    chosen: List[str] = []
+    for note in pool:
+        if entry_for(day, note) in used:
+            continue
+        chosen.append(note)
+        if len(chosen) == count:
+            return chosen
 
-def check_for_stale_entries(plan: List[Tuple[date, str]]) -> None:
-    entries = read_log_entries()
-    stale = [
-        day.isoformat()
-        for day, note in plan
-        if entries.get(day) == entry_for(day, note)
-    ]
-    if stale:
-        preview = ", ".join(stale[:5]) + (" ..." if len(stale) > 5 else "")
-        raise RuntimeError(
-            f"{LOG_FILE.relative_to(ROOT)} already lists {len(stale)} planned day(s) "
-            f"({preview}) but they have no commits, so those commits would be empty. "
-            "Commit the log file first, or delete it to regenerate."
-        )
+    index = 2
+    while len(chosen) < count:
+        note = f"{pool[index % len(pool)]} (session {index})"
+        if entry_for(day, note) not in used:
+            chosen.append(note)
+        index += 1
+    return chosen
 
 
 def build_plan(
     start: date,
     end: date,
     existing: Dict[date, int],
-    skip_existing: bool,
-) -> List[Tuple[date, str]]:
-    plan: List[Tuple[date, str]] = []
+    vary: bool,
+    include_existing: bool,
+) -> List[Tuple[date, List[str]]]:
+    logged = read_log_entries()
+    plan: List[Tuple[date, List[str]]] = []
     day = start
+
     while day <= end:
-        if not (skip_existing and existing.get(day)):
-            plan.append((day, pick_note(day)))
+        already = existing.get(day, 0)
+        if vary:
+            target = commits_for_day(day)
+            need = target - already
+        else:
+            need = 0 if (already and not include_existing) else 1
+
+        if need > 0:
+            notes = pick_notes(day, need, logged.get(day, []))
+            plan.append((day, notes))
         day += timedelta(days=1)
     return plan
 
 
 def apply_plan(
-    plan: List[Tuple[date, str]],
+    plan: List[Tuple[date, List[str]]],
     start_hour: int,
     end_hour: int,
 ) -> int:
     offset = local_offset()
-    entries = read_log_entries()
+    logged = read_log_entries()
+    log_rel = log_rel_path()
     created = 0
+    total = sum(len(notes) for _, notes in plan)
 
-    check_for_stale_entries(plan)
+    for day, notes in plan:
+        stamps = day_timestamps(day, len(notes), start_hour, end_hour)
+        for note, stamp in zip(notes, stamps):
+            iso = stamp.strftime("%Y-%m-%dT%H:%M:%S") + offset
+            logged.setdefault(day, []).append(entry_for(day, note))
+            write_log(logged)
 
-    for day, note in plan:
-        stamp = day_timestamp(day, start_hour, end_hour)
-        iso = stamp.strftime("%Y-%m-%dT%H:%M:%S") + offset
+            run_git(
+                ["commit", "-m", f"{note} ({day.isoformat()})", "--", log_rel],
+                env_extra={"GIT_AUTHOR_DATE": iso, "GIT_COMMITTER_DATE": iso},
+            )
+            created += 1
+            if created % 100 == 0:
+                print(f"  ... {created}/{total} commits")
 
-        entries[day] = entry_for(day, note)
-        write_log(entries)
-
-        run_git(["add", str(LOG_FILE.relative_to(ROOT))])
-        run_git(
-            ["commit", "-m", f"{note} ({day.isoformat()})", "--", str(LOG_FILE.relative_to(ROOT))],
-            env_extra={"GIT_AUTHOR_DATE": iso, "GIT_COMMITTER_DATE": iso},
-        )
-        created += 1
     return created
+
+
+def summarize(plan: List[Tuple[date, List[str]]]) -> None:
+    buckets = {1: 0, 2: 0, 5: 0, 8: 0}
+    for _, notes in plan:
+        count = len(notes)
+        if count == 1:
+            buckets[1] += 1
+        elif count < 5:
+            buckets[2] += 1
+        elif count < 8:
+            buckets[5] += 1
+        else:
+            buckets[8] += 1
+    print(
+        f"  days by commits: 1 -> {buckets[1]}, 2-4 -> {buckets[2]}, "
+        f"5-7 -> {buckets[5]}, 8-25 -> {buckets[8]}"
+    )
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(
         prog="backfill",
-        description="Create one real commit per empty day, backdated.",
+        description="Create real commits on empty days, backdated.",
     )
     parser.add_argument("--days", type=int, default=365, help="Days back from today (default: 365)")
     parser.add_argument("--start", default=None, help="First day (YYYY-MM-DD), overrides --days")
     parser.add_argument("--end", default=None, help="Last day (YYYY-MM-DD), default today")
     parser.add_argument("--start-hour", type=int, default=9, help="Earliest commit hour (default: 9)")
     parser.add_argument("--end-hour", type=int, default=22, help="Latest commit hour, exclusive (default: 22)")
+    parser.add_argument(
+        "--vary",
+        action="store_true",
+        help="Vary commit counts per day (1-25) instead of one commit per day",
+    )
     parser.add_argument(
         "--include-existing",
         action="store_true",
@@ -240,19 +341,25 @@ def main() -> None:
 
     ensure_log_is_clean()
     existing = committed_dates()
-    plan = build_plan(start, end, existing, skip_existing=not args.include_existing)
+    plan = build_plan(start, end, existing, args.vary, args.include_existing)
 
+    total_commits = sum(len(notes) for _, notes in plan)
     print(f"Range: {start.isoformat()} -> {end.isoformat()} ({(end - start).days + 1} days)")
-    print(f"Already have commits: {len([d for d in existing if start <= d <= end])} days")
-    print(f"To create: {len(plan)} commits")
+    print(f"Days with commits already: {len([d for d in existing if start <= d <= end])}")
+    print(f"Days to touch: {len(plan)}")
+    print(f"Commits to create: {total_commits}")
+    if args.vary:
+        summarize(plan)
 
     if not plan:
         print("Nothing to do.")
         return
 
     if args.dry_run:
-        for day, note in plan:
-            print(f"  {day.isoformat()}  {note}")
+        for day, notes in plan[:60]:
+            print(f"  {day.isoformat()}  {len(notes):>2} commit(s)  {notes[0]}")
+        if len(plan) > 60:
+            print(f"  ... {len(plan) - 60} more days")
         return
 
     if not args.yes:
@@ -262,6 +369,7 @@ def main() -> None:
             print("Cancelled.")
             return
 
+    ensure_log_tracked()
     created = apply_plan(plan, args.start_hour, args.end_hour)
     print(f"Created {created} commits. Push with: git push")
 
