@@ -132,6 +132,26 @@ solana airdrop 2
 python tests/test_token.py
 ```
 
+## Activity Backfill
+
+`scripts/backfill.py` commits one entry to `docs/activity-log.md` for each day that has no
+commit in this repo. Timestamps are set per commit so the days land correctly in the
+contribution calendar.
+
+```bash
+# Preview what would be created
+python scripts/backfill.py --dry-run
+
+# Backfill the last year
+python scripts/backfill.py --days 365 --yes
+
+# Specific range, spread across working hours
+python scripts/backfill.py --start 2026-01-01 --end 2026-06-30 --start-hour 9 --end-hour 22 --yes
+```
+
+Days that already have commits are skipped unless you pass `--include-existing`. The script
+only ever stages `docs/activity-log.md`, so unrelated work in the tree is left alone.
+
 ## License
 
 Apache 2.0
