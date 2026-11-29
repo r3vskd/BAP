@@ -2162,3 +2162,4 @@ Day-to-day notes on the BAP token work.
 - 2026-11-26 — Reviewed SPL Token authority model
 - 2026-11-27 — Annotation pass over backend helpers
 - 2026-11-28 — Drafted notes on compute budget instructions
+- 2026-11-29 — Looked at priority fee settings
