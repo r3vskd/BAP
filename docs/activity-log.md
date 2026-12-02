@@ -2165,3 +2165,4 @@ Day-to-day notes on the BAP token work.
 - 2026-11-29 — Looked at priority fee settings
 - 2026-11-30 — Drafted notes on compute budget instructions
 - 2026-12-01 — Clarified freeze authority revoke ordering
+- 2026-12-02 — Rearranged helper ordering in backend
