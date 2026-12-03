@@ -2169,3 +2169,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-02 — Wrote examples for the burn command
 - 2026-12-02 — Cross-checked decimals handling in mint_to
 - 2026-12-02 — Checked error messages for missing keypair
+- 2026-12-03 — Annotation pass over backend helpers
