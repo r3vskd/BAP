@@ -2171,3 +2171,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-02 — Checked error messages for missing keypair
 - 2026-12-03 — Annotation pass over backend helpers
 - 2026-12-04 — Traced an associated token address case
+- 2026-12-04 — Checked error messages for missing keypair
