@@ -2174,3 +2174,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-04 — Checked error messages for missing keypair
 - 2026-12-04 — Cleaned up duplicated pubkey parsing
 - 2026-12-05 — Cross-checked decimals handling in mint_to
+- 2026-12-06 — Trimmed duplicated CLI argument handling
