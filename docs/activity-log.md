@@ -2178,3 +2178,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-06 — Notes on mainnet cluster differences
 - 2026-12-07 — Compared Token Program instruction sizes
 - 2026-12-07 — Checked decimals rounding on transfers
+- 2026-12-07 — Refined the CLI help text
