@@ -2181,3 +2181,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-07 — Refined the CLI help text
 - 2026-12-07 — Noted RPC rate limit behaviour on devnet
 - 2026-12-07 — Cleaned up duplicated pubkey parsing
+- 2026-12-07 — Verified supply accounting after burn
