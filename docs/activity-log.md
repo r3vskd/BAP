@@ -2183,3 +2183,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-07 — Cleaned up duplicated pubkey parsing
 - 2026-12-07 — Verified supply accounting after burn
 - 2026-12-07 — Reviewed confirmation retry logic
+- 2026-12-07 — Reviewed SPL Token authority model
