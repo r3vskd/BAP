@@ -2187,3 +2187,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-07 — Followed the freeze authority remove path
 - 2026-12-07 — Notes on mainnet cluster differences
 - 2026-12-07 — Clarified freeze authority revoke ordering
+- 2026-12-07 — Wrote examples for the burn command
