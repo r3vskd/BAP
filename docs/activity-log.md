@@ -2190,3 +2190,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-07 — Wrote examples for the burn command
 - 2026-12-08 — Documented the metadata PDA seeds
 - 2026-12-08 — Checked devnet RPC failover behaviour
+- 2026-12-08 — Looked at priority fee settings
