@@ -2192,3 +2192,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-08 — Checked devnet RPC failover behaviour
 - 2026-12-08 — Looked at priority fee settings
 - 2026-12-08 — Refined the CLI help text
+- 2026-12-08 — Traced metadata PDA derivation again
