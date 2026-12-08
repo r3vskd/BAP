@@ -2185,3 +2185,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-07 — Reviewed confirmation retry logic
 - 2026-12-07 — Reviewed SPL Token authority model
 - 2026-12-07 — Followed the freeze authority remove path
+- 2026-12-07 — Notes on mainnet cluster differences
