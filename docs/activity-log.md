@@ -2204,3 +2204,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-09 — Reviewed confirmation retry logic
 - 2026-12-09 — Compared devnet and mainnet commitment levels
 - 2026-12-09 — Noted authority signer requirements
+- 2026-12-09 — Skimmed solders transaction signing paths
