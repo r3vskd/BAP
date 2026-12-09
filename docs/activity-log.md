@@ -2202,3 +2202,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-09 — Reviewed wallet keypair loading paths
 - 2026-12-09 — Checked rent exemption math for mints
 - 2026-12-09 — Reviewed confirmation retry logic
+- 2026-12-09 — Compared devnet and mainnet commitment levels
