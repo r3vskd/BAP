@@ -2196,3 +2196,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-08 — Outlined the metadata update instruction
 - 2026-12-09 — Wrote a short note on commitment levels
 - 2026-12-09 — Refined the CLI help text
+- 2026-12-09 — Thought about burn flow invariants
