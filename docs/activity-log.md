@@ -2198,3 +2198,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-09 — Refined the CLI help text
 - 2026-12-09 — Thought about burn flow invariants
 - 2026-12-09 — Rearranged helper ordering in backend
+- 2026-12-09 — Checked error messages for missing keypair
