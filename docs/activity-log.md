@@ -2205,3 +2205,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-09 — Compared devnet and mainnet commitment levels
 - 2026-12-09 — Noted authority signer requirements
 - 2026-12-09 — Skimmed solders transaction signing paths
+- 2026-12-09 — Wrote examples for the burn command
