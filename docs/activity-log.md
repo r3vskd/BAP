@@ -2212,3 +2212,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-09 — Noted RPC rate limit behaviour on devnet
 - 2026-12-09 — Checked devnet RPC failover behaviour
 - 2026-12-09 — Traced an associated token address case
+- 2026-12-09 — Traced metadata PDA derivation again
