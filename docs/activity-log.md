@@ -2215,3 +2215,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-09 — Traced metadata PDA derivation again
 - 2026-12-09 — Compared Token Program instruction sizes
 - 2026-12-09 — Sketched error handling for RPC timeouts
+- 2026-12-10 — Looked at priority fee settings
