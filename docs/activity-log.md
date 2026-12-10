@@ -2220,3 +2220,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-10 — Wrote up mint lifecycle edge cases
 - 2026-12-10 — Sketched error handling for RPC timeouts
 - 2026-12-10 — Followed the freeze authority remove path
+- 2026-12-10 — Verified supply accounting after burn
