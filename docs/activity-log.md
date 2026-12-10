@@ -2222,3 +2222,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-10 — Followed the freeze authority remove path
 - 2026-12-10 — Verified supply accounting after burn
 - 2026-12-10 — Inspected associated token account derivation
+- 2026-12-10 — Reviewed wallet keypair loading paths
