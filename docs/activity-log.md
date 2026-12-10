@@ -2210,3 +2210,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-09 — Notes on Metaplex metadata layout
 - 2026-12-09 — Reviewed transfer destination creation
 - 2026-12-09 — Noted RPC rate limit behaviour on devnet
+- 2026-12-09 — Checked devnet RPC failover behaviour
