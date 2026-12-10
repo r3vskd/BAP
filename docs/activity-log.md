@@ -2226,3 +2226,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-10 — Compared devnet and mainnet commitment levels
 - 2026-12-10 — Traced an associated token address case
 - 2026-12-10 — Checked rent exemption math for mints
+- 2026-12-10 — Checked error messages for missing keypair
