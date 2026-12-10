@@ -2218,3 +2218,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-10 — Looked at priority fee settings
 - 2026-12-10 — Drafted notes on compute budget instructions
 - 2026-12-10 — Wrote up mint lifecycle edge cases
+- 2026-12-10 — Sketched error handling for RPC timeouts
