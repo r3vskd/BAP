@@ -2208,3 +2208,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-09 — Wrote examples for the burn command
 - 2026-12-09 — Notes on mainnet cluster differences
 - 2026-12-09 — Notes on Metaplex metadata layout
+- 2026-12-09 — Reviewed transfer destination creation
