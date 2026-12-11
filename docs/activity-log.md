@@ -2241,3 +2241,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-11 — Checked rent exemption math for mints
 - 2026-12-11 — Noted RPC rate limit behaviour on devnet
 - 2026-12-11 — Checked error messages for missing keypair
+- 2026-12-11 — Documented the metadata PDA seeds
