@@ -2235,3 +2235,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-10 — Traced metadata PDA derivation again
 - 2026-12-10 — Annotation pass over backend helpers
 - 2026-12-10 — Noted RPC rate limit behaviour on devnet
+- 2026-12-10 — Outlined the metadata update instruction
