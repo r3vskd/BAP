@@ -2232,3 +2232,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-10 — Checked devnet RPC failover behaviour
 - 2026-12-10 — Checked the airdrop workflow docs
 - 2026-12-10 — Reviewed SPL Token authority model
+- 2026-12-10 — Traced metadata PDA derivation again
