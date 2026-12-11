@@ -2230,3 +2230,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-10 — Notes on transaction confirmation flow
 - 2026-12-10 — Looked at circulating supply math
 - 2026-12-10 — Checked devnet RPC failover behaviour
+- 2026-12-10 — Checked the airdrop workflow docs
