@@ -2238,3 +2238,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-10 — Outlined the metadata update instruction
 - 2026-12-11 — Wrote examples for the burn command
 - 2026-12-11 — Notes on Metaplex metadata layout
+- 2026-12-11 — Checked rent exemption math for mints
