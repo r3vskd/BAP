@@ -2244,3 +2244,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-11 — Documented the metadata PDA seeds
 - 2026-12-11 — Rearranged helper ordering in backend
 - 2026-12-11 — Checked devnet RPC failover behaviour
+- 2026-12-12 — Noted RPC rate limit behaviour on devnet
