@@ -2253,3 +2253,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-12 — Checked rent exemption math for mints
 - 2026-12-12 — Reviewed transfer destination creation
 - 2026-12-12 — Checked decimals rounding on transfers
+- 2026-12-12 — Tidied up local devnet setup steps
