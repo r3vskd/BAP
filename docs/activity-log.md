@@ -2255,3 +2255,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-12 — Checked decimals rounding on transfers
 - 2026-12-12 — Tidied up local devnet setup steps
 - 2026-12-12 — Cleaned up duplicated pubkey parsing
+- 2026-12-12 — Followed the freeze authority remove path
