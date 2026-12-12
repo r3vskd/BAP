@@ -2250,3 +2250,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-12 — Notes on Metaplex metadata layout
 - 2026-12-12 — Notes on transaction confirmation flow
 - 2026-12-12 — Notes on mainnet cluster differences
+- 2026-12-12 — Checked rent exemption math for mints
