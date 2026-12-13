@@ -2258,3 +2258,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-12 — Followed the freeze authority remove path
 - 2026-12-12 — Read through spl-token instruction builders
 - 2026-12-12 — Compared devnet and mainnet commitment levels
+- 2026-12-12 — Wrote a short note on commitment levels
