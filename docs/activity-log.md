@@ -2264,3 +2264,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-13 — Checked the airdrop workflow docs
 - 2026-12-13 — Reviewed confirmation retry logic
 - 2026-12-13 — Wrote examples for the burn command
+- 2026-12-13 — Traced an associated token address case
