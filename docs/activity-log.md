@@ -2271,3 +2271,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-15 — Reviewed SPL Token authority model
 - 2026-12-15 — Refined the CLI help text
 - 2026-12-15 — Checked the airdrop workflow docs
+- 2026-12-15 — Checked devnet RPC failover behaviour
