@@ -2269,3 +2269,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-15 — Sketched the token account creation flow
 - 2026-12-15 — Noted RPC rate limit behaviour on devnet
 - 2026-12-15 — Reviewed SPL Token authority model
+- 2026-12-15 — Refined the CLI help text
