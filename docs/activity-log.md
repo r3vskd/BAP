@@ -2268,3 +2268,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-14 — Clarified freeze authority revoke ordering
 - 2026-12-15 — Sketched the token account creation flow
 - 2026-12-15 — Noted RPC rate limit behaviour on devnet
+- 2026-12-15 — Reviewed SPL Token authority model
