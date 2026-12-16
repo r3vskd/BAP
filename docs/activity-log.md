@@ -2282,3 +2282,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-16 — Reviewed wallet keypair loading paths
 - 2026-12-16 — Annotation pass over backend helpers
 - 2026-12-16 — Read through spl-token instruction builders
+- 2026-12-16 — Reread the mint account layout offsets
