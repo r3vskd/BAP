@@ -2274,3 +2274,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-15 — Checked devnet RPC failover behaviour
 - 2026-12-15 — Reviewed confirmation retry logic
 - 2026-12-15 — Read the solders instruction constructors
+- 2026-12-15 — Notes on Metaplex metadata layout
