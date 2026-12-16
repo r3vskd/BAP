@@ -2277,3 +2277,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-15 — Notes on Metaplex metadata layout
 - 2026-12-15 — Skimmed solders transaction signing paths
 - 2026-12-15 — Trimmed duplicated CLI argument handling
+- 2026-12-15 — Notes on mainnet cluster differences
