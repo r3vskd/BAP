@@ -2286,3 +2286,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-16 — Wrote up mint lifecycle edge cases
 - 2026-12-16 — Checked the airdrop workflow docs
 - 2026-12-16 — Trimmed duplicated CLI argument handling
+- 2026-12-16 — Checked rent exemption math for mints
