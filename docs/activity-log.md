@@ -2279,3 +2279,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-15 — Trimmed duplicated CLI argument handling
 - 2026-12-15 — Notes on mainnet cluster differences
 - 2026-12-16 — Looked at priority fee settings
+- 2026-12-16 — Reviewed wallet keypair loading paths
