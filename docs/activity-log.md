@@ -2281,3 +2281,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-16 — Looked at priority fee settings
 - 2026-12-16 — Reviewed wallet keypair loading paths
 - 2026-12-16 — Annotation pass over backend helpers
+- 2026-12-16 — Read through spl-token instruction builders
