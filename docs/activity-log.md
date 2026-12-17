@@ -2295,3 +2295,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-17 — Documented the metadata PDA seeds
 - 2026-12-17 — Wrote examples for the burn command
 - 2026-12-17 — Cross-checked decimals handling in mint_to
+- 2026-12-17 — Notes on Metaplex metadata layout
