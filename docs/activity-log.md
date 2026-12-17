@@ -2293,3 +2293,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-16 — Reviewed SPL Token authority model
 - 2026-12-17 — Reread the mint account layout offsets
 - 2026-12-17 — Documented the metadata PDA seeds
+- 2026-12-17 — Wrote examples for the burn command
