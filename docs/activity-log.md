@@ -2300,3 +2300,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-17 — Read the solders instruction constructors
 - 2026-12-17 — Checked rent exemption math for mints
 - 2026-12-17 — Refined the CLI help text
+- 2026-12-17 — Wrote a short note on commitment levels
