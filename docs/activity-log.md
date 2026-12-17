@@ -2289,3 +2289,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-16 — Checked rent exemption math for mints
 - 2026-12-16 — Wrote examples for the burn command
 - 2026-12-16 — Traced metadata PDA derivation again
+- 2026-12-16 — Sketched error handling for RPC timeouts
