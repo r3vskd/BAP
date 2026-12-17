@@ -2292,3 +2292,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-16 — Sketched error handling for RPC timeouts
 - 2026-12-16 — Reviewed SPL Token authority model
 - 2026-12-17 — Reread the mint account layout offsets
+- 2026-12-17 — Documented the metadata PDA seeds
