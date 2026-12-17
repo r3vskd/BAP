@@ -2297,3 +2297,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-17 — Cross-checked decimals handling in mint_to
 - 2026-12-17 — Notes on Metaplex metadata layout
 - 2026-12-17 — Rearranged helper ordering in backend
+- 2026-12-17 — Read the solders instruction constructors
