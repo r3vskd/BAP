@@ -2302,3 +2302,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-17 — Refined the CLI help text
 - 2026-12-17 — Wrote a short note on commitment levels
 - 2026-12-17 — Reviewed wallet keypair loading paths
+- 2026-12-17 — Traced an associated token address case
