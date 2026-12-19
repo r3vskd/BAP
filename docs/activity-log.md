@@ -2315,3 +2315,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-18 — Sketched error handling for RPC timeouts
 - 2026-12-18 — Reread the mint account layout offsets
 - 2026-12-18 — Reviewed wallet keypair loading paths
+- 2026-12-18 — Noted authority signer requirements
