@@ -2321,3 +2321,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-20 — Noted authority signer requirements
 - 2026-12-20 — Sketched the token account creation flow
 - 2026-12-20 — Traced metadata PDA derivation again
+- 2026-12-20 — Compared devnet and mainnet commitment levels
