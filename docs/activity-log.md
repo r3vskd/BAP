@@ -2319,3 +2319,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-19 — Traced an associated token address case
 - 2026-12-20 — Refined the CLI help text
 - 2026-12-20 — Noted authority signer requirements
+- 2026-12-20 — Sketched the token account creation flow
