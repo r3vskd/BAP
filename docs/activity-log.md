@@ -2326,3 +2326,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-20 — Traced an associated token address case
 - 2026-12-21 — Sketched error handling for RPC timeouts
 - 2026-12-22 — Rearranged helper ordering in backend
+- 2026-12-22 — Cleaned up duplicated pubkey parsing
