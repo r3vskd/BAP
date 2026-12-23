@@ -2328,3 +2328,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-22 — Rearranged helper ordering in backend
 - 2026-12-22 — Cleaned up duplicated pubkey parsing
 - 2026-12-22 — Reviewed SPL Token authority model
+- 2026-12-23 — Rearranged helper ordering in backend
