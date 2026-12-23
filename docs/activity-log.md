@@ -2331,3 +2331,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-23 — Rearranged helper ordering in backend
 - 2026-12-23 — Trimmed duplicated CLI argument handling
 - 2026-12-23 — Sketched error handling for RPC timeouts
+- 2026-12-23 — Checked error messages for missing keypair
