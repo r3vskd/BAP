@@ -2333,3 +2333,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-23 — Sketched error handling for RPC timeouts
 - 2026-12-23 — Checked error messages for missing keypair
 - 2026-12-23 — Cleaned up duplicated pubkey parsing
+- 2026-12-24 — Checked error messages for missing keypair
