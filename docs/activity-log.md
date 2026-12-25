@@ -2338,3 +2338,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-24 — Rearranged helper ordering in backend
 - 2026-12-24 — Reviewed confirmation retry logic
 - 2026-12-25 — Rearranged helper ordering in backend
+- 2026-12-25 — Noted authority signer requirements
