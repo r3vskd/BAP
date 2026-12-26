@@ -2343,3 +2343,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-25 — Checked rent exemption math for mints
 - 2026-12-25 — Noted RPC rate limit behaviour on devnet
 - 2026-12-26 — Sketched the token account creation flow
+- 2026-12-26 — Checked rent exemption math for mints
