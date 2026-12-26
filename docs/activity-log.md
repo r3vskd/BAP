@@ -2341,3 +2341,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-25 — Noted authority signer requirements
 - 2026-12-25 — Tidied up local devnet setup steps
 - 2026-12-25 — Checked rent exemption math for mints
+- 2026-12-25 — Noted RPC rate limit behaviour on devnet
