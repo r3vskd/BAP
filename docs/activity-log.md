@@ -2346,3 +2346,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-26 — Checked rent exemption math for mints
 - 2026-12-26 — Drafted notes on compute budget instructions
 - 2026-12-26 — Rearranged helper ordering in backend
+- 2026-12-27 — Compared Token Program instruction sizes
