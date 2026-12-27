@@ -2345,3 +2345,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-26 — Sketched the token account creation flow
 - 2026-12-26 — Checked rent exemption math for mints
 - 2026-12-26 — Drafted notes on compute budget instructions
+- 2026-12-26 — Rearranged helper ordering in backend
