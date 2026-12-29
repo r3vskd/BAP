@@ -2350,3 +2350,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-27 — Checked rent exemption math for mints
 - 2026-12-28 — Verified supply accounting after burn
 - 2026-12-29 — Documented the metadata PDA seeds
+- 2026-12-29 — Cross-checked decimals handling in mint_to
