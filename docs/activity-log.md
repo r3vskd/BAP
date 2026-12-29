@@ -2354,3 +2354,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-29 — Reviewed SPL Token authority model
 - 2026-12-29 — Trimmed duplicated CLI argument handling
 - 2026-12-29 — Read through spl-token instruction builders
+- 2026-12-29 — Verified supply accounting after burn
