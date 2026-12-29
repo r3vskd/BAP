@@ -2352,3 +2352,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-29 — Documented the metadata PDA seeds
 - 2026-12-29 — Cross-checked decimals handling in mint_to
 - 2026-12-29 — Reviewed SPL Token authority model
+- 2026-12-29 — Trimmed duplicated CLI argument handling
