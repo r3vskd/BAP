@@ -2356,3 +2356,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-29 — Read through spl-token instruction builders
 - 2026-12-29 — Verified supply accounting after burn
 - 2026-12-29 — Notes on transaction confirmation flow
+- 2026-12-29 — Tidied up local devnet setup steps
