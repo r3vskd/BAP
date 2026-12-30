@@ -2364,3 +2364,4 @@ Day-to-day notes on the BAP token work.
 - 2026-12-29 — Skimmed solders transaction signing paths
 - 2026-12-30 — Looked at circulating supply math
 - 2026-12-30 — Checked the airdrop workflow docs
+- 2026-12-30 — Read through spl-token instruction builders
